@@ -92,3 +92,12 @@ my_homepage/
 [2026-11-20 Apple 风格极简收敛更新]
 - site/ 全部 11 页与 css/js/README.md 已更新为 Apple 风格极简视觉体系（版本号 v=20261120r2），site/assets/、CNAME、.surgeignore 原字节不变；
 - 新增 docs/gemini-apple-refinement-20261120/ 归档 Apple 官方实测数据、删改说明、验收报告与代表截图。
+
+[2026-12-03 AI 全栈重构 · Obsidian Instrument × Swiss Paper 架构升级]
+- 新增前端源码工程 web/（Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + Motion + Vaul + Sonner + cmdk + 自托管 @fontsource-variable/geist & geist-mono），编译输出 11 个独立 MPA 静态页与分包产物至 site/bundle/，保留 site/assets/ 全部 67 份原始素材与 CNAME/.surgeignore 原字节不变，清理旧 site/css/ 与 site/js/。
+- 单一配置与数据层位于 web/src/config/services.ts 与 web/src/data/*.ts；视觉令牌迁移自本地前端审美库（linear-site / elaya-dark-palette / raycast-glass-nav / rauno-craft / emil-interaction-craft / vercel-geist-site / diagram-design）。
+- 回退分支：backup/apple-refinement-20261203（指向 03e7d07）。
+
+[2026-12-03 追加 · 实时云端探活与 IS6335 Tableau 完整接入]
+- 首页 `TelemetryPanel` 改为加载即自动发起 CloudBase 3 服务实时探活（含手动重新实测按钮），实测全部 3 项服务返回真实延迟。
+- 从 `E:\Study\CityU\IS6335\GroupProject\最终版\Tableau\` 与 `数据/derived/` 接入 IS6335 NYC Taxi Tableau 成果：新增 `site/assets/taxi/{tableau-dashboard,tableau-map,tableau-heatmap}.webp`、`tableau-demo.mp4`（由原 HEVC 转码为全浏览器兼容 H.264 + faststart，3.17MB）与 `IS6335_C_dashboard.twbx`（760KB）；新增 `web/src/data/nycTaxi.ts` 与 `NycTaxiTableau.tsx`（在 `works.html#nyc-taxi` 提供与工作簿逐分对齐的行政区/街区交互看板、7×24 热图、60s 录屏播放与工作簿下载，并同步更新首页/简历/英文页全部入口）。

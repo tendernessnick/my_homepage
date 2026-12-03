@@ -1,234 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark" class="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ruijie Hu (HU RUIJIE)</title>
   <meta name="description" content="Ruijie Hu (HU RUIJIE): BEng CS (GPA 4.1/5), MSc in Artificial Intelligence in Business candidate at CityU HK, Business/Strategy/Data Analysis." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
-  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
-  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
+  <script>
+    (function(){try{var t=localStorage.getItem('hrj-theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');}catch(e){document.documentElement.dataset.theme='dark';document.documentElement.classList.add('dark');}})();
+  </script>
+  <script type="module" crossorigin src="./bundle/en-DZigPWGr.js"></script>
+  <link rel="modulepreload" crossorigin href="./bundle/vendor-react-BI09GmxX.js">
+  <link rel="modulepreload" crossorigin href="./bundle/vendor-ui-BHYc-NPO.js">
+  <link rel="modulepreload" crossorigin href="./bundle/vendor-motion-CSewmvEk.js">
+  <link rel="modulepreload" crossorigin href="./bundle/SiteShell-BfLvFElf.js">
+  <link rel="modulepreload" crossorigin href="./bundle/SpotlightCard-ABwVlXw0.js">
+  <link rel="modulepreload" crossorigin href="./bundle/CopyStateButton-BVDd5sHr.js">
+  <link rel="modulepreload" crossorigin href="./bundle/ServiceAction-BHy-AipV.js">
+  <link rel="stylesheet" crossorigin href="./bundle/SiteShell-BU9a7fUl.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand-mark" href="en.html">Ruijie Hu</a>
-      <nav class="site-nav" aria-label="Sections">
-        <a class="site-nav__link" href="#about">Overview</a>
-        <a class="site-nav__link" href="#projects">Projects</a>
-        <a class="site-nav__link" href="#experience">Experience</a>
-        <a class="site-nav__link" href="#education">Education</a>
-        <a class="site-nav__link" href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="nav-icon-btn" href="index.html" lang="zh-CN">中文</a>
-        <a class="btn btn--primary btn--sm en-header-cv" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">English CV</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="home-hero" id="about" aria-labelledby="en-title">
-      <div class="container">
-        <div class="home-hero__grid">
-          <div>
-            <span class="status-pill">Strategy Intern · Shenzhen</span>
-            <h1 class="home-hero__name" id="en-title">Ruijie Hu <span class="home-hero__en">胡睿杰</span></h1>
-            <p class="home-hero__role">Business · Strategy · Commercial · Data Analysis</p>
-            <p class="home-hero__facts">
-              MSc in Artificial Intelligence in Business candidate at City University of Hong Kong (2026–2027). BEng in Computer Science, Changzhou University (GPA 4.1 / 5). IELTS 7.0. Five internships and four AI-assisted independent products.
-            </p>
-            <div class="btn-group home-hero__actions">
-              <a class="btn btn--primary" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">English CV PDF</a>
-              <a class="btn btn--outline" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">Chinese CV (Latest)</a>
-              <a class="cta-link" href="index.html" lang="zh-CN">中文完整站</a>
-            </div>
-            <p class="text-xs muted" style="margin-top:0.85rem;">Chinese PDF includes the 4 tool projects &amp; IS6335; English PDF is the general edition.</p>
-          </div>
-          <figure class="portrait-card" style="margin:0;">
-            <img src="assets/profile-hero.jpg" alt="Portrait of Ruijie Hu" width="720" height="960" loading="eager" />
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section surface-alt" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" id="projects-title">Selected Work</h2>
-        </div>
-
-        <div class="grid-2">
-          <article class="card">
-            <div class="meta-line"><span class="status-pill">Live Web App</span><span>AI-Assisted · FastAPI · DuckDB</span></div>
-            <h3 class="card__title">Data Helper</h3>
-            <p class="card__body">Rules-based Excel/CSV preparation workbench with issue sampling, preview-before-apply cleaning, multi-step rollback, DuckDB SQL, and MCP. In a UCI Online Retail II e-commerce preprocessing case (1,067,371 → 805,549 valid-sales rows; 8 → 7 columns), the score shifted 83.4 → 77.5 as both row filter and column projection changed (not directly comparable).</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <span data-service-slot="DATAHELPER_DEMO_URL" data-active-label="Open App" data-pending-label="Unavailable" data-link-class="btn btn--primary btn--sm">
-                  <a class="btn btn--primary btn--sm" href="https://data-helper1-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">Open App</a>
-                </span>
-                <a class="cta-link" href="data-case.html">Case (中文)</a>
-                <a class="cta-link" href="https://github.com/tendernessnick/data-helper" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="meta-line"><span>Windows Released</span><span>AI-Assisted · Electron · React</span></div>
-            <h3 class="card__title">NoticeMe</h3>
-            <p class="card__body">Local-first tasks, daily planner, recurring reminders, and diary with atomic JSON backups. Reminder scheduling does not depend on LLMs; optional local AI proposals require preview and confirmation.</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/noticeme/releases/latest" target="_blank" rel="noopener noreferrer">Windows Release</a>
-                <a class="cta-link" href="https://github.com/tendernessnick/noticeme" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="meta-line"><span class="status-pill">Live PWA</span><span>AI-Assisted · 57 HK Tennis Courts</span></div>
-            <h3 class="card__title">Weather Helper</h3>
-            <p class="card__body">1/2/3-hour court rain-risk support combining HKO SWIRLS, Open-Meteo, and ERA5 with pre-play snapshots and dual-track station/community verification. Outputs a 0–100 heuristic risk index (not a calibrated probability) and flags insufficient data explicitly.</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <span data-service-slot="WEATHER_APP_URL" data-active-label="Open App" data-pending-label="Unavailable" data-link-class="btn btn--primary btn--sm">
-                  <a class="btn btn--primary btn--sm" href="https://weather-helper-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">Open App</a>
-                </span>
-                <a class="cta-link" href="https://github.com/tendernessnick/weather_helper" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="meta-line"><span>Released</span><span>AI-Assisted · .NET 8 · WPF / Avalonia</span></div>
-            <h3 class="card__title">MailHelper</h3>
-            <p class="card__body">Local campus email triage (7 categories, P0–P3), review queue turning manual corrections into sender rules, and due-date syncing from supported Canvas notification templates.</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/mail_helper/releases/latest" target="_blank" rel="noopener noreferrer">Download</a>
-                <a class="cta-link" href="https://github.com/tendernessnick/mail_helper" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card" id="nyc-taxi">
-            <div class="meta-line"><span>CityU IS6335 · Nov 2026</span><span>Independent · AI-Assisted · R &amp; Python</span></div>
-            <h3 class="card__title">NYC Taxi Operations Analysis</h3>
-            <p class="card__body">Cleaned 4,145,257 March 2025 TLC yellow-taxi records into 3,801,542 valid trips in R plus 20 selected monthly observations (Mar/Jun/Sep/Dec across 2015, 2019, 2021, 2023, 2025), cross-checked in Python. JFK flat-rate trips: <strong>2.73% of valid trips</strong> and <strong>10.12% of gross fare revenue</strong> (<code>fare_amount</code>, not net profit).</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <span data-service-slot="TAXI_TABLEAU_URL" data-active-label="Open Tableau Showcase" data-pending-label="Tableau showcase coming soon" data-link-class="btn btn--primary btn--sm">
-                  <span class="service-pending" aria-disabled="true">Tableau showcase coming soon</span>
-                </span>
-                <a class="cta-link" href="works.html#nyc-taxi">Details (中文)</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="meta-line"><span>BEng Thesis · 2025</span><span>PyTorch · FastAPI · CloudBase</span></div>
-            <h3 class="card__title">SE-CGAN Image Dehazing</h3>
-            <p class="card__body">Tiramisu U-Net + 70×70 PatchGAN deployed from PyQt6 desktop demo to a containerized FastAPI inference service (PNG/JPG ≤ 128KB, 256px longest edge). Offline SOTS: PSNR 28.05 dB / SSIM 0.9707.</p>
-            <div class="card__foot">
-              <div class="btn-group">
-                <a class="btn btn--primary btn--sm" href="dehaze.html">Compare &amp; Specs</a>
-                <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="Live Demo" data-pending-label="Unavailable" data-link-class="cta-link">
-                  <a class="cta-link" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                </span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-head"><h2 class="section-title" id="experience-title">Experience</h2></div>
-        <div class="exp-list">
-          <div class="exp-row">
-            <div class="exp-row__time">Oct 2026 — Present<br /><span class="status-pill" style="margin-top:0.25rem;">Current · Role Scope</span></div>
-            <div><div class="exp-row__org">Shenzhen DNS Industries Co., Ltd.</div><div class="exp-row__role">Strategy Intern · Strategy &amp; Investment Dept</div></div>
-            <p class="card__body">Role scope: consumer-electronics industry tracking, competitor benchmarking, market-size data compilation, and strategy briefing materials.</p>
-          </div>
-          <div class="exp-row">
-            <div class="exp-row__time">Sep — Dec 2025</div>
-            <div><div class="exp-row__org">FESCO Adecco Shanghai</div><div class="exp-row__role">Business Data Analysis Intern</div></div>
-            <p class="card__body">~900 recruiting-operation records funnel analysis; 257 interviews (90 second-round) &amp; 220-candidate tracker; batch CV-archiving toolchain.</p>
-          </div>
-          <div class="exp-row">
-            <div class="exp-row__time">Jun — Aug 2025</div>
-            <div><div class="exp-row__org">Hainan Yutai Private Fund</div><div class="exp-row__role">Investment Manager's Assistant (Intern)</div></div>
-            <p class="card__body">651-stock factor ranking, 2020–2025 index-option pandas backtest pipeline (incl. CSI 300 Covered Call), and Fama–French 3-factor replication (historical research backtests).</p>
-          </div>
-          <div class="exp-row">
-            <div class="exp-row__time">Dec 2024 — Jan 2025<br />Jan — Feb 2024</div>
-            <div><div class="exp-row__org">Ruixin IT · Jindian Software</div><div class="exp-row__role">Embedded &amp; Software Dev Intern</div></div>
-            <p class="card__body">ARM board test setup, debugging &amp; technical documentation; government-platform app feature updates, API &amp; black-box testing.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section surface-alt" id="education" aria-labelledby="education-title">
-      <div class="container">
-        <div class="section-head"><h2 class="section-title" id="education-title">Education &amp; Toolkit</h2></div>
-        <div class="grid-3">
-          <article class="card">
-            <span class="kicker">2026.09 — 2027.06</span>
-            <h3 class="card__title">City University of Hong Kong</h3>
-            <p class="card__body">MSc in Artificial Intelligence in Business.</p>
-          </article>
-          <article class="card">
-            <span class="kicker">2021.10 — 2025.06</span>
-            <h3 class="card__title">Changzhou University</h3>
-            <p class="card__body">BEng in Computer Science and Technology, Hua Luogeng College · GPA 4.1 / 5.</p>
-          </article>
-          <article class="card">
-            <span class="kicker">Skills &amp; Beyond</span>
-            <h3 class="card__title">Toolkit</h3>
-            <p class="card__body">Python, R, SQL, Excel, Power BI, FastAPI, MCP. IELTS 7.0, CDA Level I. Tennis, photography, video editing.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="card">
-          <h2 class="section-title" id="contact-title">Contact</h2>
-          <div class="stat-strip" style="border-top:0;padding-block:0.5rem;">
-            <div><span class="stat-item__label">Email</span><a class="mono" href="mailto:921458257@qq.com">921458257@qq.com</a></div>
-            <div><span class="stat-item__label">Phone</span><a class="mono" href="tel:+8618916647173">+86 189 1664 7173</a></div>
-            <div><span class="stat-item__label">WeChat</span><span class="mono">nick921458257</span></div>
-            <div><span class="stat-item__label">GitHub</span><a class="mono" href="https://github.com/tendernessnick" target="_blank" rel="noopener noreferrer">tendernessnick</a></div>
-          </div>
-          <div class="btn-group">
-            <button type="button" class="btn btn--primary btn--sm" data-copy-text="921458257@qq.com" data-copy-label="Email" data-copied-text="Copied" data-fail-text="Copy failed: 921458257@qq.com">Copy Email</button>
-            <a class="btn btn--outline btn--sm" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">English CV</a>
-            <a class="btn btn--subtle btn--sm" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">Chinese CV</a>
-            <a class="cta-link" href="cv.html">Online CV (中文)</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Ruijie Hu (HU RUIJIE)</span>
-        <a href="index.html" lang="zh-CN">中文站</a>
-      </div>
-    </div>
-  </footer>
-
-  <script type="module" src="js/main.js?v=20261120r2"></script>
+  <div id="root"></div>
 </body>
 </html>

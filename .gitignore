@@ -12,3 +12,7 @@ photo/
 
 # 后端已迁出至 F:\AICoding\dehaze-api（独立仓库），此处仅剩空壳，防误建
 dehaze-api/
+
+# 前端源码工程依赖缓存
+web/node_modules/
+web/.vite/

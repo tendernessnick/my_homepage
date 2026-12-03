@@ -1,0 +1,317 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+/* ==========================================================================
+   OBSIDIAN INSTRUMENT × SWISS PAPER DESIGN SYSTEM
+   Migrated & adapted from Front-end_Aesthetic_Accumulation:
+   - linear-site (6-step dark surface scale & restraint)
+   - elaya-dark-palette & elaya-motion (flat dark bg, single easing curve)
+   - raycast-glass-nav (137deg glass island, top 1px highlight, 4-layer pearl CTA)
+   - vercel-geist-site & light-paper.css (Swiss light grayscale ladder)
+   - diagram-design (burnt-orange focal accent, WCAG calibrated, zero purple)
+   - rauno-craft & emil-interaction-craft (spring micro-interactions, drawer)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #08090a;
+  --bg-panel: #111214;
+  --bg-surface: #161718;
+  --bg-elevated: #1c1c1f;
+  --bg-raised: #232326;
+  --bg-hover: rgba(255, 255, 255, 0.055);
+
+  --border-subtle: rgba(255, 255, 255, 0.075);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --ink-primary: #f7f8f8;
+  --ink-secondary: #b8bcc4;
+  --ink-muted: #8a8f98;
+
+  /* Single focal accent (diagram-design dark focal — zero purple/violet) */
+  --accent-focal: #f08a59;
+  --accent-focal-soft: rgba(240, 138, 89, 0.12);
+  --accent-link: #739fdf;
+  --accent-live: #22c55e;
+  --accent-live-soft: rgba(34, 197, 94, 0.13);
+
+  /* Raycast floating glass island */
+  --glass-bg: linear-gradient(137deg, rgba(17, 18, 20, 0.80) 4.87%, rgba(11, 12, 14, 0.92) 75.88%);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-top-light: inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  --glass-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+
+  /* Raycast 4-layer pearl CTA */
+  --pearl-bg: #e6e6e6;
+  --pearl-fg: #18181b;
+  --pearl-shadow:
+    0 0 0 1.5px rgba(0, 0, 0, 0.55),
+    0 0 16px rgba(255, 255, 255, 0.16),
+    inset 0 -1px 0.5px rgba(0, 0, 0, 0.24),
+    inset 0 1px 0.5px #ffffff;
+
+  --spotlight-color: rgba(255, 255, 255, 0.09);
+  --spotlight-border: rgba(255, 255, 255, 0.22);
+  --drawer-bg: #161718;
+  --drawer-overlay: rgba(0, 0, 0, 0.58);
+  --code-bg: #0f1012;
+
+  /* Hero subtle sheen (elaya-dark-palette) */
+  --hero-grad-from: #ffffff;
+  --hero-grad-to: #a8adb5;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #fafafa;
+  --bg-panel: #f3f3f2;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-raised: #efefed;
+  --bg-hover: rgba(23, 23, 23, 0.045);
+
+  --border-subtle: rgba(23, 23, 23, 0.09);
+  --border-strong: rgba(23, 23, 23, 0.2);
+
+  --ink-primary: #171717;
+  --ink-secondary: #4a4a4e;
+  --ink-muted: #66666b;
+
+  /* Single focal accent (diagram-design light focal — 4.71:1 WCAG AA) */
+  --accent-focal: #bf4520;
+  --accent-focal-soft: rgba(191, 69, 32, 0.09);
+  --accent-link: #2e5aa8;
+  --accent-live: #15803d;
+  --accent-live-soft: rgba(21, 128, 61, 0.10);
+
+  /* Light frosted glass island */
+  --glass-bg: linear-gradient(137deg, rgba(255, 255, 255, 0.86) 4.87%, rgba(248, 248, 248, 0.94) 75.88%);
+  --glass-border: rgba(23, 23, 23, 0.09);
+  --glass-top-light: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+
+  /* Crisp ink CTA on light paper */
+  --pearl-bg: #171717;
+  --pearl-fg: #fafafa;
+  --pearl-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  --spotlight-color: rgba(23, 23, 23, 0.04);
+  --spotlight-border: rgba(23, 23, 23, 0.18);
+  --drawer-bg: #f4f4f5;
+  --drawer-overlay: rgba(0, 0, 0, 0.4);
+  --code-bg: #141518;
+
+  --hero-grad-from: #171717;
+  --hero-grad-to: #4d4d4d;
+}
+
+:root {
+  --font-sans: "Geist Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+  --ease-out-strong: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.2, 1.3, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    font-size: 15px;
+    line-height: 1.65;
+    overflow-x: clip;
+    caret-color: var(--accent-focal);
+  }
+
+  ::selection {
+    background: var(--accent-focal);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-focal);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  [id] {
+    scroll-margin-top: 96px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 999px;
+  }
+}
+
+/* Signature utilities */
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-sheen {
+  background: linear-gradient(96deg, var(--hero-grad-from) 0%, var(--hero-grad-to) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-nav {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-top-light), var(--glass-shadow);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.pearl-btn {
+  background: var(--pearl-bg);
+  color: var(--pearl-fg);
+  box-shadow: var(--pearl-shadow);
+  transition:
+    transform 240ms var(--ease-spring),
+    box-shadow 240ms var(--ease-out-strong),
+    opacity 180ms var(--ease-out-strong);
+}
+
+.pearl-btn:hover {
+  transform: translateY(-1px);
+}
+
+.pearl-btn:active {
+  transform: scale(0.98);
+}
+
+/* Linear radial spotlight border card */
+.spotlight-card {
+  position: relative;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition:
+    transform 260ms var(--ease-out-strong),
+    border-color 260ms var(--ease-out-strong),
+    background-color 260ms var(--ease-out-strong);
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 280ms var(--ease-out-strong);
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    var(--spotlight-color),
+    transparent 65%
+  );
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.spotlight-card:hover {
+  border-color: var(--border-strong);
+}
+
+/* Grid accordion smooth height (web-motion-tech-map) */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 340ms var(--ease-out-strong);
+}
+
+.accordion-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+/* Reduced motion strict fallback */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Clean A4 print styling for CV */
+@media print {
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --bg-page: #ffffff !important;
+    --bg-panel: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --bg-elevated: #ffffff !important;
+    --ink-primary: #171717 !important;
+    --ink-secondary: #333333 !important;
+    --ink-muted: #555555 !important;
+    --border-subtle: #dddddd !important;
+    --border-strong: #cccccc !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #171717 !important;
+    font-size: 11pt !important;
+    line-height: 1.48 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .spotlight-card {
+    border: 1px solid #e2e2e2 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}
