@@ -3,28 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>关于我 · 胡睿杰 HU RUIJIE</title>
-  <meta name="description" content="了解胡睿杰的教育背景、工作方式、按使用场景组织的工具箱以及网球、摄影与内容创作经历。" />
+  <title>关于 · 胡睿杰 HU RUIJIE</title>
+  <meta name="description" content="胡睿杰的教育背景、专业能力与校园经历。" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120" />
-  <link rel="stylesheet" href="css/base.css?v=20261120" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120" />
-  <link rel="stylesheet" href="css/components.css?v=20261120" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文内容</a>
+  <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="index.html" aria-label="返回胡睿杰首页">
-        <span class="brand-mark__monogram" aria-hidden="true">HR</span>
-        <span class="brand-mark__text">
-          <span class="brand-mark__name">胡睿杰</span>
-          <span class="brand-mark__sub">HU RUIJIE · 2026</span>
-        </span>
-      </a>
-
+      <a class="brand-mark" href="index.html">胡睿杰</a>
       <nav class="site-nav" aria-label="主导航">
         <a class="site-nav__link" href="index.html">首页</a>
         <a class="site-nav__link" href="about.html" aria-current="page">关于</a>
@@ -34,238 +27,153 @@
         <a class="site-nav__link" href="life.html">生活</a>
         <a class="site-nav__link" href="contact.html">联系</a>
       </nav>
-
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-cmd-open aria-label="站内快速索引">
-          <span>索引</span>
-          <kbd class="icon-btn__kbd">Ctrl K</kbd>
+        <button type="button" class="nav-icon-btn" data-cmd-open aria-label="搜索">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
-        <a class="icon-btn lang-pill" href="en.html" lang="en">EN</a>
-        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
+        <a class="nav-icon-btn" href="en.html" lang="en">EN</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="菜单">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 5.5h13M2.5 12.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer" hidden>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="移动端导航">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="导航菜单">
       <div class="mobile-drawer__head">
-        <span class="brand-mark__name">胡睿杰 · HU RUIJIE</span>
-        <button type="button" class="icon-btn" data-drawer-close>关闭</button>
+        <span style="font-weight:600;">胡睿杰</span>
+        <button type="button" class="nav-icon-btn" data-drawer-close>关闭</button>
       </div>
-      <nav class="mobile-drawer__nav" aria-label="移动端主导航">
-        <a class="mobile-drawer__link" href="index.html"><span>首页</span><span class="mono">00</span></a>
-        <a class="mobile-drawer__link" href="about.html" aria-current="page"><span>关于我</span><span class="mono">01</span></a>
-        <a class="mobile-drawer__link" href="experience.html"><span>实习与校园经历</span><span class="mono">02</span></a>
-        <a class="mobile-drawer__link" href="works.html"><span>作品与研究</span><span class="mono">03</span></a>
-        <a class="mobile-drawer__link" href="cv.html"><span>在线简历</span><span class="mono">04</span></a>
-        <a class="mobile-drawer__link" href="life.html"><span>摄影与生活</span><span class="mono">05</span></a>
-        <a class="mobile-drawer__link" href="contact.html"><span>联系我</span><span class="mono">06</span></a>
-        <a class="mobile-drawer__link" href="en.html" lang="en"><span>English Brief</span><span class="mono">EN</span></a>
+      <nav class="mobile-drawer__nav" aria-label="移动端导航">
+        <a class="mobile-drawer__link" href="index.html">首页</a>
+        <a class="mobile-drawer__link" href="about.html" aria-current="page">关于</a>
+        <a class="mobile-drawer__link" href="experience.html">经历</a>
+        <a class="mobile-drawer__link" href="works.html">作品</a>
+        <a class="mobile-drawer__link" href="cv.html">简历</a>
+        <a class="mobile-drawer__link" href="life.html">生活</a>
+        <a class="mobile-drawer__link" href="contact.html">联系</a>
+        <a class="mobile-drawer__link" href="en.html" lang="en">English</a>
       </nav>
-      <div class="mobile-drawer__meta">
-        <a class="btn btn--primary" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">下载中文简历 PDF ↓</a>
-      </div>
     </div>
   </div>
 
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <div class="page-hero__grid page-hero__grid--split">
+        <div class="home-hero__grid">
           <div>
-            <span class="eyebrow">01 / ABOUT · 人物档案</span>
+            <span class="kicker">上海出发 · 深圳在岗实习</span>
             <h1 class="page-hero__title" id="bio-title">从代码出发，走近业务。</h1>
-            <p class="page-hero__lead">
-              我是胡睿杰，常州大学华罗庚学院计算机科学与技术本科毕业（GPA 4.1/5），现于香港城市大学攻读商业人工智能硕士（MSc in Artificial Intelligence in Business，2026.09–2027.06）。上海出发，目前在深圳和宏战略与投资部实习。
+            <p class="page-hero__sub">
+              常州大学华罗庚学院计算机科学与技术本科（GPA 4.1/5），香港城市大学商业人工智能硕士在读（MSc in Artificial Intelligence in Business，2026.09–2027.06）。
             </p>
-            <p class="card__body" style="margin-top:0.85rem;max-width:60ch;">
-              过去几段实习走过人力资源业务数据、私募量化研究、嵌入式与软件开发，现在正把分析习惯延伸至消费电子产业链与战略研究。相比停留在概念，我更习惯用真实数据、可核对的口径和可以打开使用的工具来回答问题。
+            <p class="card__body" style="margin-top:1rem;max-width:54ch;">
+              经历覆盖战略行研、业务数据分析、私募量化与软件开发；英语可作为工作语言（雅思 7.0）。
             </p>
-            <div class="jump-pills">
-              <a class="jump-pill" href="#approach">工作方法 ↓</a>
-              <a class="jump-pill" href="#toolbox">按场景组织的工具箱 ↓</a>
-              <a class="jump-pill" href="#bio-outside-title">屏幕之外 ↓</a>
-              <a class="jump-pill" href="cv.html">完整在线履历 ↗</a>
+            <div class="btn-group" style="margin-top:1.5rem;">
+              <a class="btn btn--primary" href="cv.html">在线简历</a>
+              <a class="cta-link" href="experience.html">实习经历</a>
+              <a class="cta-link" href="works.html">作品集</a>
             </div>
           </div>
-
-          <div class="dossier-portrait">
-            <div class="dossier-portrait__frame">
-              <img src="assets/profile-hero.jpg" alt="胡睿杰个人照片" width="720" height="960" loading="eager" />
-            </div>
-            <div class="dossier-portrait__sheet">
-              <div class="dossier-portrait__row"><span class="dossier-portrait__k">本科 GPA</span><span class="dossier-portrait__v">4.1 / 5</span></div>
-              <div class="dossier-portrait__row"><span class="dossier-portrait__k">雅思成绩</span><span class="dossier-portrait__v">7.0（可作为工作语言）</span></div>
-              <div class="dossier-portrait__row"><span class="dossier-portrait__k">实习记录</span><span class="dossier-portrait__v">5 段（含战略与投资部在岗）</span></div>
-              <div class="dossier-portrait__row"><span class="dossier-portrait__k">AI 辅助产品</span><span class="dossier-portrait__v">4 个（2 在线 + 2 桌面）</span></div>
-            </div>
-          </div>
+          <figure class="portrait-card" style="margin:0;">
+            <img src="assets/profile-hero.jpg" alt="胡睿杰个人照片" width="720" height="960" loading="eager" />
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Working Approach -->
-    <section class="section" id="approach" aria-labelledby="approach-title">
+    <section class="section surface-alt" id="approach" aria-labelledby="approach-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">HOW I WORK · 数据 → 工具 → 业务</span>
-          <h2 class="section-title" id="approach-title">我怎样做一件事</h2>
-          <p class="section-lead">在数据分析、工具开发与行业研究之间，我尽量保持同一套可追溯的工作秩序。</p>
+          <h2 class="section-title" id="approach-title">核心方向</h2>
         </div>
-
         <div class="grid-3">
           <article class="card">
-            <span class="eyebrow">01 / UNDERSTAND</span>
-            <h3 class="card__title">先把数据与口径讲清楚</h3>
-            <p class="card__body">
-              用 Python / SQL 整理原始数据时，先定义一行记录代表什么、指标口径是什么，再看结果。外企德科实习中 900 条运营明细的转化拆解，以及 Data Helper 对百万行电商数据的体检复核，都从这一步开始。
-            </p>
-            <div class="card__foot">
-              <a href="experience.html#waifuyuan">看业务数据分析经历 ↗</a>
-            </div>
+            <h3 class="card__title">数据与口径</h3>
+            <p class="card__body">以 Python / R / SQL 整理原始明细并先界定指标口径，覆盖外企德科 900 条运营转化分析、NYC Taxi 380 万行程与 Data Helper 电商案例复核。</p>
+            <div class="card__foot"><a class="cta-link" href="data-case.html">数据案例</a></div>
           </article>
-
           <article class="card">
-            <span class="eyebrow">02 / BUILD</span>
-            <h3 class="card__title">把重复动作做成工具</h3>
-            <p class="card__body">
-              从批量归档简历的 bat + Excel 工具链，到处理表格、天气、校园邮件和日常提醒的四个 AI 辅助独立产品；本科毕业设计也从 PyTorch 训练继续做成 FastAPI 在线去雾服务。
-            </p>
-            <div class="card__foot">
-              <a href="works.html">看看我做的工具 ↗</a>
-            </div>
+            <h3 class="card__title">工具与交付</h3>
+            <p class="card__body">AI 辅助独立完成 NoticeMe、Data Helper、Weather Helper、MailHelper 四个工具，并将 SE-CGAN 毕业设计部署为云端在线推理服务。</p>
+            <div class="card__foot"><a class="cta-link" href="works.html">查看作品</a></div>
           </article>
-
           <article class="card">
-            <span class="eyebrow">03 / EXPLAIN</span>
-            <h3 class="card__title">让结论有来路、有边界</h3>
-            <p class="card__body">
-              在钰泰实习中，从 651 只股票的多因子打分做到股指期权策略回测与结项汇报；目前在和宏的岗位职责方向则延伸到消费电子产业链、竞品与市场数据整理。报告结论时，明确区分事实、假设与边界。
-            </p>
-            <div class="card__foot">
-              <a href="experience.html">看研究与实习记录 ↗</a>
-            </div>
+            <h3 class="card__title">行业与研究</h3>
+            <p class="card__body">钰泰私募 651 只股票多因子打分、期权策略历史回测与三因子复现；现于深圳和宏战略与投资部实习，岗位职责方向为消费电子产业链与竞品资料整理。</p>
+            <div class="card__foot"><a class="cta-link" href="experience.html">实习记录</a></div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Toolbox by Scenario -->
-    <section class="section section--bordered surface-subtle" id="toolbox" aria-labelledby="toolbox-title">
+    <section class="section" id="toolbox" aria-labelledby="toolbox-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">TOOLKIT · 按使用场景，而非熟练度打分</span>
-          <h2 class="section-title" id="toolbox-title">工具随问题而来</h2>
+          <h2 class="section-title" id="toolbox-title">工具栈</h2>
         </div>
-
         <div class="grid-3">
           <article class="card">
-            <span class="eyebrow">01 / DATA · 整理、分析与呈现</span>
-            <h3 class="card__title">数据与分析</h3>
-            <p class="card__body">
-              Python 数据分析、R（ggplot2 / sf / igraph）、SQL（DataGrip / DuckDB）、Power BI 可视化、Kettle 数据整理入库、Excel 高级应用，覆盖从清洗、复核到可视化表达的完整流程。
-            </p>
-            <div class="badge-row">
-              <span class="badge">Python</span>
-              <span class="badge">SQL / DuckDB</span>
-              <span class="badge">R</span>
-              <span class="badge">Power BI</span>
-              <span class="badge">Kettle</span>
-              <span class="badge">Excel</span>
-            </div>
+            <h3 class="card__title">数据分析</h3>
+            <p class="card__body">Python、R（ggplot2 / sf / igraph）、SQL（DataGrip / DuckDB）、Power BI、Kettle、Excel 高级应用。</p>
           </article>
-
           <article class="card">
-            <span class="eyebrow">02 / BUILD · 产品与工程落地</span>
-            <h3 class="card__title">AI 应用与开发</h3>
-            <p class="card__body">
-              NoticeMe 使用 Electron / React / TypeScript；Data Helper 结合 FastAPI、DuckDB 与 Vue3 / ECharts；天气助手采用 React / Tailwind；MailHelper 用 WPF / Avalonia 共享 .NET 8 核心。另熟悉 Function Calling / MCP 接入 LLM、PyTorch 训练模型，并有 Android 与软件测试经历。
-            </p>
-            <div class="badge-row">
-              <span class="badge">FastAPI</span>
-              <span class="badge">Function Calling / MCP</span>
-              <span class="badge">PyTorch</span>
-              <span class="badge">Web / Desktop</span>
-              <span class="badge">Android</span>
-            </div>
+            <h3 class="card__title">产品与 AI 工程</h3>
+            <p class="card__body">FastAPI、DuckDB / Parquet、React / Vue3 / TypeScript、Electron、.NET 8（WPF / Avalonia）、PyTorch、Function Calling / MCP、Android。</p>
           </article>
-
           <article class="card">
-            <span class="eyebrow">03 / CREATE · 影像与表达</span>
-            <h3 class="card__title">媒体与内容排版</h3>
-            <p class="card__body">
-              使用 PR / 剪映剪辑视频，Lightroom / Photoshop 修图，135 编辑器完成公众号排版与美编（并能轻度调整格式代码）。这些工具积累自学院新闻部运营工作与日常创作。
-            </p>
-            <div class="badge-row">
-              <span class="badge">PR / 剪映</span>
-              <span class="badge">Lightroom / PS</span>
-              <span class="badge">135 编辑器</span>
-            </div>
+            <h3 class="card__title">影像与排版</h3>
+            <p class="card__body">Premiere Pro / 剪映、Lightroom / Photoshop、135 编辑器公众号排版与美编。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Beyond the Screen -->
-    <section class="section" aria-labelledby="bio-outside-title">
+    <section class="section surface-alt" aria-labelledby="bio-outside-title">
       <div class="container">
-        <div class="card">
-          <div class="split-asymmetric">
-            <div>
-              <span class="eyebrow">BEYOND THE SCREEN · SPORT / CREATE / OBSERVE</span>
-              <h2 class="section-title" id="bio-outside-title" style="margin-top:0.65rem;">也在球场和取景框里，练习另一种观察。</h2>
-              <p class="card__body" style="margin-top:0.9rem;">
-                本科担任常州大学网球协会社长，独立组织 10+ 次周常训练、累计 100+ 人次参与，并参与策划校级比赛与执裁；也担任华罗庚学院学生会新闻部部长，统筹官方公众号内容与美编，累计产出近 50 篇推文、阅读量 10k+。协调人与事、把信息说清楚，都是这些经历留下的长期练习。
-              </p>
-              <div class="btn-group" style="margin-top:1.35rem;">
-                <a class="btn btn--primary" href="life.html">翻开生活与摄影档案 ↗</a>
-                <a class="btn btn--secondary" href="works.html#wx">查看 8 篇代表推文</a>
-              </div>
+        <div class="split-2">
+          <div>
+            <span class="kicker">校园与日常</span>
+            <h2 class="section-title" id="bio-outside-title">球场与取景框</h2>
+            <p class="card__body" style="margin-top:1rem;">
+              常州大学网球协会社长（独立组织周训 10+ 次、累计 100+ 人次，策划并执裁校级比赛）；华罗庚学院学生会新闻部部长（产出近 50 篇推文，累计阅读 10k+）。
+            </p>
+            <div class="btn-group" style="margin-top:1.35rem;">
+              <a class="cta-link" href="life.html">摄影与生活</a>
+              <a class="cta-link" href="works.html#wx">代表推文</a>
             </div>
-            <div class="grid-2" style="gap:0.75rem;">
-              <div class="media-frame" style="aspect-ratio:3/4;">
-                <img src="assets/life/life-p1.jpg" alt="背着相机走在林荫小路上" width="675" height="900" loading="lazy" />
-              </div>
-              <div class="media-frame" style="aspect-ratio:3/4;">
-                <img src="assets/life/life-p3.jpg" alt="雪场手持相机观察风景" width="675" height="900" loading="lazy" />
-              </div>
+          </div>
+          <div class="grid-2" style="gap:0.85rem;">
+            <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;">
+              <img src="assets/life/life-p1.jpg" alt="手持相机走在林荫小路" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" />
+            </div>
+            <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;">
+              <img src="assets/life/life-p3.jpg" alt="雪场手持相机" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" />
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <nav class="page-pager" aria-label="页面前后跳转">
+    <nav class="page-pager" aria-label="页面跳转">
       <div class="container page-pager__inner">
-        <a class="pager-card" href="index.html">
-          <span class="pager-card__kicker">← 上一页</span>
-          <span class="pager-card__title">回到主页</span>
-        </a>
-        <a class="pager-card pager-card--next" href="experience.html">
-          <span class="pager-card__kicker">继续阅读 →</span>
-          <span class="pager-card__title">实习与校园经历</span>
-        </a>
+        <a class="pager-link" href="index.html">‹ 首页</a>
+        <a class="pager-link" href="experience.html">实习与校园经历 ›</a>
       </div>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:0;">
-        <span>© 2026 胡睿杰 HU RUIJIE</span>
-        <div class="btn-group">
-          <a href="cv.html">在线简历</a>
-          <a href="works.html">全部作品</a>
-          <a href="contact.html">联系我</a>
-        </div>
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 胡睿杰</span>
+        <nav class="footer-nav"><a href="cv.html">简历</a><a href="works.html">作品</a><a href="contact.html">联系</a></nav>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=20261120"></script>
+  <script type="module" src="js/main.js?v=20261120r2"></script>
 </body>
 </html>

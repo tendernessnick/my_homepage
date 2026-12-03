@@ -88,3 +88,7 @@ my_homepage/
 - 样式拆分为 site/css/{tokens,base,layout,components,pages}.css；
 - 脚本拆分为 site/js/{config,main,compare,lightbox,data-case}.js（config.js 为服务入口单一配置文件）；
 - 设计说明、验证报告与截图位于 docs/gemini-independent-redesign-20261120/。
+
+[2026-11-20 Apple 风格极简收敛更新]
+- site/ 全部 11 页与 css/js/README.md 已更新为 Apple 风格极简视觉体系（版本号 v=20261120r2），site/assets/、CNAME、.surgeignore 原字节不变；
+- 新增 docs/gemini-apple-refinement-20261120/ 归档 Apple 官方实测数据、删改说明、验收报告与代表截图。

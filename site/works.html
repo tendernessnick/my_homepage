@@ -3,27 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>作品、产品与研究 · 胡睿杰 HU RUIJIE</title>
-  <meta name="description" content="胡睿杰全部代表作品：NoticeMe、Data Helper、Weather Helper、MailHelper 四个 AI 辅助独立开发产品，SE-CGAN 图像去雾研究，CityU IS6335 纽约出租车运营分析，8 篇公众号代表推文与 12 张证书原件墙。" />
+  <title>作品 · 胡睿杰 HU RUIJIE</title>
+  <meta name="description" content="NoticeMe、Data Helper、Weather Helper、MailHelper、SE-CGAN 图像去雾、NYC Taxi 运营分析、8 篇公众号代表推文与 12 张证书原件。" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120" />
-  <link rel="stylesheet" href="css/base.css?v=20261120" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120" />
-  <link rel="stylesheet" href="css/components.css?v=20261120" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文内容</a>
+  <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="index.html">
-        <span class="brand-mark__monogram" aria-hidden="true">HR</span>
-        <span class="brand-mark__text">
-          <span class="brand-mark__name">胡睿杰</span>
-          <span class="brand-mark__sub">HU RUIJIE · 2026</span>
-        </span>
-      </a>
+      <a class="brand-mark" href="index.html">胡睿杰</a>
       <nav class="site-nav" aria-label="主导航">
         <a class="site-nav__link" href="index.html">首页</a>
         <a class="site-nav__link" href="about.html">关于</a>
@@ -34,35 +28,32 @@
         <a class="site-nav__link" href="contact.html">联系</a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-cmd-open aria-label="站内快速索引">
-          <span>索引</span>
-          <kbd class="icon-btn__kbd">Ctrl K</kbd>
+        <button type="button" class="nav-icon-btn" data-cmd-open aria-label="搜索">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
-        <a class="icon-btn lang-pill" href="en.html" lang="en">EN</a>
-        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
+        <a class="nav-icon-btn" href="en.html" lang="en">EN</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="菜单">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 5.5h13M2.5 12.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer" hidden>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="移动端导航">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="导航菜单">
       <div class="mobile-drawer__head">
-        <span class="brand-mark__name">胡睿杰 · HU RUIJIE</span>
-        <button type="button" class="icon-btn" data-drawer-close>关闭</button>
+        <span style="font-weight:600;">胡睿杰</span>
+        <button type="button" class="nav-icon-btn" data-drawer-close>关闭</button>
       </div>
-      <nav class="mobile-drawer__nav" aria-label="移动端主导航">
-        <a class="mobile-drawer__link" href="index.html"><span>首页</span><span class="mono">00</span></a>
-        <a class="mobile-drawer__link" href="about.html"><span>关于我</span><span class="mono">01</span></a>
-        <a class="mobile-drawer__link" href="experience.html"><span>实习与校园经历</span><span class="mono">02</span></a>
-        <a class="mobile-drawer__link" href="works.html" aria-current="page"><span>作品与研究</span><span class="mono">03</span></a>
-        <a class="mobile-drawer__link" href="cv.html"><span>在线简历</span><span class="mono">04</span></a>
-        <a class="mobile-drawer__link" href="life.html"><span>摄影与生活</span><span class="mono">05</span></a>
-        <a class="mobile-drawer__link" href="contact.html"><span>联系我</span><span class="mono">06</span></a>
-        <a class="mobile-drawer__link" href="en.html" lang="en"><span>English Brief</span><span class="mono">EN</span></a>
+      <nav class="mobile-drawer__nav" aria-label="移动端导航">
+        <a class="mobile-drawer__link" href="index.html">首页</a>
+        <a class="mobile-drawer__link" href="about.html">关于</a>
+        <a class="mobile-drawer__link" href="experience.html">经历</a>
+        <a class="mobile-drawer__link" href="works.html" aria-current="page">作品</a>
+        <a class="mobile-drawer__link" href="cv.html">简历</a>
+        <a class="mobile-drawer__link" href="life.html">生活</a>
+        <a class="mobile-drawer__link" href="contact.html">联系</a>
+        <a class="mobile-drawer__link" href="en.html" lang="en">English</a>
       </nav>
     </div>
   </div>
@@ -70,523 +61,334 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">03 / WORKS · 产品、研究与内容档案</span>
-        <h1 class="page-hero__title">从一个真实问题，做到可验证的结果</h1>
-        <p class="page-hero__lead">
-          包含四个 AI 辅助独立开发产品、一项图像去雾研究、一项百万级行程数据分析案例，以及 8 篇校园公众号代表推文与 12 张证书原件档案。
-        </p>
-
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.5rem;">
-          <div class="filter-bar" data-filter-group data-filter-target="[data-work-item]" data-filter-status="#works-filter-status" role="group" aria-label="按类型筛选六项代表作品">
-            <button type="button" class="filter-btn" data-filter-value="all" aria-pressed="true">全部作品 (6)</button>
+        <h1 class="page-hero__title">作品与研究</h1>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.35rem;">
+          <div class="filter-bar" data-filter-group data-filter-target="[data-work-item]" role="group" aria-label="筛选作品">
+            <button type="button" class="filter-btn" data-filter-value="all" aria-pressed="true">全部 (6)</button>
             <button type="button" class="filter-btn" data-filter-value="product" aria-pressed="false">独立产品 (4)</button>
             <button type="button" class="filter-btn" data-filter-value="research" aria-pressed="false">数据与研究 (2)</button>
           </div>
-          <span class="mono" id="works-filter-status" data-template="当前显示 {n} 项作品" style="font-size:var(--text-xs);color:var(--ink-muted);">当前显示 6 项作品</span>
-        </div>
-
-        <div class="jump-pills">
-          <a class="jump-pill" href="#noticeme">01 NoticeMe</a>
-          <a class="jump-pill" href="#data-helper">02 Data Helper</a>
-          <a class="jump-pill" href="#weather-helper">03 Weather Helper</a>
-          <a class="jump-pill" href="#mail-helper">04 MailHelper</a>
-          <a class="jump-pill" href="#dehaze">05 SE-CGAN 去雾</a>
-          <a class="jump-pill" href="#nyc-taxi">06 NYC Taxi 分析</a>
-          <a class="jump-pill" href="#wx">公众号推文 (8)</a>
-          <a class="jump-pill" href="#certs">证书原件墙 (12)</a>
-          <a class="jump-pill" href="#docs">材料入口 ↓</a>
+          <div class="btn-group">
+            <a class="cta-link" href="#wx">公众号推文 (8)</a>
+            <a class="cta-link" href="#certs">证书墙 (12)</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Six Core Works -->
     <section class="section section--tight">
       <div class="container">
         <!-- 01 NoticeMe -->
-        <article class="work-dossier" id="noticeme" data-work-item data-category="product">
+        <article class="work-row" id="noticeme" data-work-item data-category="product">
           <div>
-            <div class="card__meta">
-              <span>01 / NOTICEME · 2026.11</span>
-              <span class="badge badge--cobalt">独立开发 · AI 辅助 · Windows 版已发布</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">NoticeMe · 待办、提醒与日记</h2>
+            <div class="meta-line"><span>2026.11</span><span>独立开发 · AI 辅助 · Windows 版已发布</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">NoticeMe · 待办、提醒与日记</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              把随手想到的事情记下来，再在需要的时候提醒自己。面向待办分散、容易遗漏的个人用户，整合任务清单、今日计划、重复提醒与日记；个人数据完全保存在本机（JSON 原子写入与 7 份滚动备份）。目前 Windows 版已发布（不推断 macOS 已正式发布）。
+              本机优先桌面工具（JSON 原子写入与 7 份滚动备份），整合任务清单、今日计划、重复提醒与日记；支持自然语言快速记任务、置顶提醒卡、延后与未处理循环提醒。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>规则式快速记录与可靠提醒：</strong>支持“明天 9 点交周报”等自然语言创建任务，搭配置顶卡片、提示音、系统通知、延后提醒与未处理循环提醒；提醒调度不依赖模型。</li>
-              <li><strong>可选本地 AI 边界：</strong>本地 AI 能力默认关闭，用于长文本拆解待办、从日记提取任务或周回顾，所有提议须先预览确认后才保存。</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">Electron</span>
-              <span class="badge">React · TypeScript</span>
-              <span class="badge">Zustand</span>
-              <span class="badge">本地存储 · 7 份备份</span>
-            </div>
+            <p class="note-line" style="margin-top:0.85rem;">
+              提醒调度不依赖模型；可选本地 AI 默认关闭，提议须预览确认后保存。
+            </p>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/noticeme/releases/latest" target="_blank" rel="noopener noreferrer">下载 Windows 版 ↗</a>
-              <a class="btn btn--secondary btn--sm" href="https://github.com/tendernessnick/noticeme" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+              <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/noticeme/releases/latest" target="_blank" rel="noopener noreferrer">下载 Windows 版</a>
+              <a class="cta-link" href="https://github.com/tendernessnick/noticeme" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/noticeme-tasks.webp" data-lightbox-caption="NoticeMe 真实应用截图节选：今日任务列表、快速添加与提醒事项">
-              <img src="assets/previews/noticeme-tasks.webp" alt="NoticeMe 真实应用截图节选：任务列表、快速添加和待办分类" width="1280" height="620" loading="lazy" />
-              <span class="zoom-trigger__pill">点击放大原图</span>
+          <div>
+            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/noticeme-tasks.webp" data-lightbox-caption="NoticeMe 任务界面">
+              <img src="assets/previews/noticeme-tasks.webp" alt="NoticeMe 任务界面" width="1280" height="620" loading="lazy" />
             </button>
-            <span class="mono" style="font-size:var(--text-xs);color:var(--ink-muted);">真实应用截图节选 · 演示任务</span>
           </div>
         </article>
 
         <!-- 02 Data Helper -->
-        <article class="work-dossier" id="data-helper" data-work-item data-category="product">
+        <article class="work-row" id="data-helper" data-work-item data-category="product">
           <div>
-            <div class="card__meta">
-              <span>02 / DATA HELPER · 2026.09</span>
-              <span class="badge badge--court">独立开发 · AI 辅助 · 已上线</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">数据分析小助手 · Data Helper</h2>
+            <div class="meta-line"><span class="status-pill">已上线</span><span>2026.09 · 独立开发 · AI 辅助</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">Data Helper · 数据分析小助手</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              面向 Excel / CSV 分析前处理的规则体检工作台：导入、诊断、先预览后应用清洗、多步撤销与版本回溯、DuckDB SQL 查询与导出，支持 MCP 协议外接 AI 客户端（另维护独立运营看板扩展分支）。桌面版在本机处理，云部署版在服务容器内处理。
+              面向 Excel / CSV 分析前处理的规则体检工作台（FastAPI / DuckDB / Parquet / Vue3 / ECharts）：识别缺失、重复、格式与列间关系异常，清洗先预览后确认，支持多步撤销、版本回溯、SQL 导出与 MCP 接口（另维护独立运营看板扩展分支）。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>纯本地规则体检引擎：</strong>0–100 规则评分与多维诊断清单，提供问题证据样本与一键修复入口，可检测缺失、重复、格式及列间算术关系与函数依赖异常。</li>
-              <li><strong>UCI Online Retail II 真实留存案例：</strong>对 1,067,371 行零售交易明细按有效销售业务口径筛选至 805,549 行（8 列投影为 7 列，规则评分 83.4 → 77.5），揭示样本与列集合同时变化时不能把分差简单判为质量提升或退步。</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">FastAPI</span>
-              <span class="badge">DuckDB</span>
-              <span class="badge">Parquet 列存</span>
-              <span class="badge">Vue3 · ECharts</span>
-              <span class="badge">MCP</span>
-            </div>
+            <p class="note-line" style="margin-top:0.85rem;">
+              UCI Online Retail II 电商预处理案例：按有效销售业务口径由 1,067,371 行筛选至 805,549 行（8 列→7 列，规则评分 83.4→77.5）。
+            </p>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <span data-service-slot="DATAHELPER_DEMO_URL" data-active-label="打开在线应用 ↗" data-pending-label="应用维护中" data-link-class="btn btn--primary btn--sm">
-                <a class="btn btn--primary btn--sm" href="https://data-helper1-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">打开在线应用 ↗</a>
+              <span data-service-slot="DATAHELPER_DEMO_URL" data-active-label="在线打开" data-pending-label="暂不可用" data-link-class="btn btn--primary btn--sm">
+                <a class="btn btn--primary btn--sm" href="https://data-helper1-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">在线打开</a>
               </span>
-              <a class="btn btn--accent btn--sm" href="data-case.html">阅读评分下降深度案例 ↗</a>
-              <a class="btn btn--secondary btn--sm" href="https://github.com/tendernessnick/data-helper" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+              <a class="btn btn--outline btn--sm" href="data-case.html">评分变化深度案例</a>
+              <a class="cta-link" href="https://github.com/tendernessnick/data-helper" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/data-workbench.png" data-lightbox-caption="Data Helper 真实工作台：示例销售数据表、清洗侧栏与底部 DuckDB SQL 控制台">
-              <img src="assets/previews/data-workbench-1280.webp" alt="Data Helper 真实工作台：示例销售数据表、数据清洗侧栏和底部 SQL 控制台" width="1280" height="720" loading="lazy" />
-              <span class="zoom-trigger__pill">点击查看高清原图</span>
+          <div>
+            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/data-workbench.png" data-lightbox-caption="Data Helper 工作台">
+              <img src="assets/previews/data-workbench-1280.webp" alt="Data Helper 工作台界面" width="1280" height="720" loading="lazy" />
             </button>
-            <span class="mono" style="font-size:var(--text-xs);color:var(--ink-muted);">真实工作台截图 · 示例销售数据</span>
           </div>
         </article>
 
         <!-- 03 Weather Helper -->
-        <article class="work-dossier" id="weather-helper" data-work-item data-category="product">
+        <article class="work-row" id="weather-helper" data-work-item data-category="product">
           <div>
-            <div class="card__meta">
-              <span>03 / WEATHER HELPER · 2026.09</span>
-              <span class="badge badge--court">独立开发 · AI 辅助 · 已上线</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">网球天气助手（香港）· Weather Helper</h2>
+            <div class="meta-line"><span class="status-pill">已上线</span><span>2026.09 · 独立开发 · AI 辅助</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">Weather Helper · 香港网球天气助手</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              覆盖香港 57 个公共网球场的出行降雨决策 PWA：整合香港天文台 SWIRLS 临近预报、Open-Meteo 集合预报与 ERA5 历史气候资料，按开打时间与 1/2/3 小时场次提供风险评估、「去哪打」时段选场、雨团地图与开打前 Web Push 提醒。
+              覆盖香港 57 个公共网球场（React 19 / FastAPI / Web Push），融合 HKO SWIRLS、Open-Meteo 与 ERA5，按开打时间及 1/2/3 小时场次提供风险评估、时段选场、雨图与事前快照双轨验证（测站实测 + 球友上报，比较漏报、误报与 Brier 误差）。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>事前快照与双轨验证：</strong>冻结开打前的预报版本，与天文台测站实测及球友现场上报（地理围栏 + 冷却防刷）配对，比较漏报、误报与误差（Brier）。</li>
-              <li><strong>诚实边界与无法判断提示：</strong>0–100 启发式降雨风险指数<strong>不是已验证的真实降雨概率</strong>，单小时峰值不等于整场降雨概率；当数据过期、缺失或覆盖不足时，明确提示“无法判断”，不宣称准确率提升。</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">React 19 · Vite</span>
-              <span class="badge">Tailwind 4</span>
-              <span class="badge">FastAPI</span>
-              <span class="badge">Web Push</span>
-              <span class="badge">CloudBase</span>
-            </div>
+            <p class="note-line" style="margin-top:0.85rem;">
+              0–100 启发式降雨风险指数不是已验证的真实降雨概率，单小时峰值不等于整场概率；过期、缺失或覆盖不足提示“无法判断”。
+            </p>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <span data-service-slot="WEATHER_APP_URL" data-active-label="打开在线应用 ↗" data-pending-label="应用维护中" data-link-class="btn btn--primary btn--sm">
-                <a class="btn btn--primary btn--sm" href="https://weather-helper-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">打开在线应用 ↗</a>
+              <span data-service-slot="WEATHER_APP_URL" data-active-label="在线打开" data-pending-label="暂不可用" data-link-class="btn btn--primary btn--sm">
+                <a class="btn btn--primary btn--sm" href="https://weather-helper-312215-10-1477032709.sh.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">在线打开</a>
               </span>
-              <a class="btn btn--secondary btn--sm" href="https://github.com/tendernessnick/weather_helper" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+              <a class="cta-link" href="https://github.com/tendernessnick/weather_helper" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/weather-current.webp" data-lightbox-caption="Weather Helper 历史首页截图（2026-11-14 13:09 HKT 采集，非实时天气）">
-              <img src="assets/previews/weather-current.webp" alt="网球天气助手历史首页截图：57 个公共网球场入口与采集时刻概览，非实时天气" width="900" height="860" loading="lazy" />
-              <span class="zoom-trigger__pill">历史截图 · 点击放大</span>
+          <div>
+            <button type="button" class="zoom-trigger" data-lightbox-group="previews" data-lightbox-src="assets/previews/weather-current.webp" data-lightbox-caption="Weather Helper 历史界面（2026-11-14 13:09 HKT，非实时）">
+              <img src="assets/previews/weather-current.webp" alt="Weather Helper 2026-11-14 历史界面截图" width="900" height="860" loading="lazy" />
             </button>
-            <span class="mono" style="font-size:var(--text-xs);color:var(--accent-clay);">2026-11-14 13:09 HKT · 历史静态截图，非实时天气</span>
+            <p class="text-xs muted" style="margin-top:0.45rem;">2026-11-14 13:09 HKT · 历史截图，非实时</p>
           </div>
         </article>
 
         <!-- 04 MailHelper -->
-        <article class="work-dossier" id="mail-helper" data-work-item data-category="product">
+        <article class="work-row" id="mail-helper" data-work-item data-category="product">
           <div>
-            <div class="card__meta">
-              <span>04 / MAILHELPER · 2026.10</span>
-              <span class="badge badge--cobalt">独立开发 · AI 辅助 · 双平台已发布</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">邮箱管家 · MailHelper</h2>
+            <div class="meta-line"><span>2026.10</span><span>独立开发 · AI 辅助 · 已发布</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">MailHelper · 校园邮件管家</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              面向港校学生的 Windows / macOS 桌面校园邮件工具：通过已登录的经典版 Outlook 同步邮件，本机完成分类且不保存邮箱凭据，让缴费、面试邀约与课业截止不再淹没在收件箱里。
+              .NET 8 共享核心 + WPF / Avalonia 本地桌面工具：同步经典版 Outlook 邮件并本机分类（不存邮箱凭据），自动归入七类与 P0–P3 分级；不确定邮件进入“待确认”支持人工纠错沉淀同发件人规则，并从 Canvas 模板通知合并与同步作业截止事项。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>七类分级与人工纠错沉淀：</strong>自动归入七类（课程 / 职业发展 / 校园事务 / 财务缴费 / 通知 / 订阅 / 其他）并标注 P0–P3 重要度；不确定邮件进入「待确认」不默默分错，人工纠正一封即沉淀同发件人规则，支持自写规则与保存前试跑。</li>
-              <li><strong>Canvas 模板化截止同步：</strong>从已有 Canvas 模板化通知提取作业截止时间，按日期分组并提供临期提醒，合并重复通知并同步截止变更。（仅针对已有 Canvas 模板，不宣称可识别任意邮件）</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">.NET 8 共享核心</span>
-              <span class="badge">Windows WPF</span>
-              <span class="badge">macOS Avalonia</span>
-              <span class="badge">EF Core · SQLite</span>
-              <span class="badge">GitHub Actions</span>
-            </div>
+            <p class="note-line" style="margin-top:0.85rem;">
+              截止时间提取仅限已有 Canvas 模板化通知。
+            </p>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/mail_helper/releases/latest" target="_blank" rel="noopener noreferrer">下载最新版 ↗</a>
-              <a class="btn btn--secondary btn--sm" href="https://github.com/tendernessnick/mail_helper" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+              <a class="btn btn--primary btn--sm" href="https://github.com/tendernessnick/mail_helper/releases/latest" target="_blank" rel="noopener noreferrer">下载最新版</a>
+              <a class="cta-link" href="https://github.com/tendernessnick/mail_helper" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <div class="mail-mockup" style="padding:1.2rem;">
-              <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.55rem;border-bottom:1px solid var(--rule-hairline);">
-                <span class="mono" style="font-size:0.75rem;font-weight:700;">MAILHELPER / 分拣示意</span>
-                <span class="badge badge--clay">示意界面 · 匿名样例</span>
-              </div>
-              <div class="mail-mockup__row">
-                <span class="mail-mockup__tag mail-mockup__tag--p0">P0</span>
-                <span><strong>缴费截止提醒</strong> · 财务缴费（样例邮件）</span>
-                <span class="mono">高优提醒</span>
-              </div>
-              <div class="mail-mockup__row">
-                <span class="mail-mockup__tag mail-mockup__tag--p1">P1</span>
-                <span><strong>实习面试邀请</strong> · 职业发展（样例邮件）</span>
-                <span class="mono">置顶关注</span>
-              </div>
-              <div class="mail-mockup__row">
-                <span class="mail-mockup__tag mail-mockup__tag--p1">DDL</span>
-                <span><strong>Canvas 作业通知</strong> · 仅识别 Canvas 模板化通知 → 临期提醒</span>
-                <span class="mono">课程学习</span>
-              </div>
-              <div class="mail-mockup__row">
-                <span class="mail-mockup__tag mail-mockup__tag--review">待确认</span>
-                <span><strong>低置信度通知</strong> · 人工改分一次，同发件人后续自动归位</span>
-                <span class="mono">规则沉淀</span>
-              </div>
+          <div class="mail-preview" style="padding:1.15rem;">
+            <div class="meta-line" style="padding-bottom:0.45rem;border-bottom:1px solid var(--line-subtle);">
+              <span>示意界面 · 全部匿名样例</span>
             </div>
-            <span class="mono" style="font-size:var(--text-xs);color:var(--ink-muted);">为保护隐私，本栏为结构示意界面，全部使用匿名样例，非真实收件箱截图。</span>
+            <div class="mail-preview__row"><span class="mail-tag mail-tag--p0">P0</span><span>缴费截止提醒 · 财务缴费</span><span class="muted">高优</span></div>
+            <div class="mail-preview__row"><span class="mail-tag mail-tag--p1">P1</span><span>实习面试邀请 · 职业发展</span><span class="muted">置顶</span></div>
+            <div class="mail-preview__row"><span class="mail-tag mail-tag--p1">DDL</span><span>Canvas 作业通知 · 模板化 DDL 提取</span><span class="muted">课程</span></div>
+            <div class="mail-preview__row"><span class="mail-tag">待确认</span><span>人工改分一次，同发件人后续自动归位</span><span class="muted">规则</span></div>
           </div>
         </article>
 
-        <!-- 05 SE-CGAN Dehaze -->
-        <article class="work-dossier" id="dehaze" data-work-item data-category="research">
+        <!-- 05 SE-CGAN -->
+        <article class="work-row" id="dehaze" data-work-item data-category="research">
           <div>
-            <div class="card__meta">
-              <span>05 / SE-CGAN · 本科毕业设计</span>
-              <span class="badge badge--cobalt">视觉研究 · 独立在线演示</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">单幅图像去雾 · SE-CGAN</h2>
+            <div class="meta-line"><span>2025</span><span>本科毕业设计 · 独立在线演示</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">SE-CGAN · 单幅图像去雾</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              采用条件生成对抗网络（Tiramisu 密集连接 U-Net 生成器 + 70×70 PatchGAN 判别器，L1 重建 + VGG 感知 + 对抗损失联合训练）解决单幅图像去雾问题，并完成从 PyQt6 桌面端到 FastAPI + Docker + CloudBase 独立推理服务的工程交付。
+              Tiramisu 密集连接 U-Net 生成器 + 70×70 PatchGAN 判别器，L1 + VGG 感知 + 对抗损失训练；RESIDE 与 O-HAZE 数据集评测，PyQt6 桌面端迁至 FastAPI + Docker + CloudBase 独立推理服务。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>离线评测口径：</strong>基于 RESIDE 合成雾图与 O-HAZE 真实雾图训练，SOTS 测试集离线记录 PSNR 28.05 / SSIM 0.9707，并校验导出权重与训练工程一致。</li>
-              <li><strong>在线推理口径（与离线分开说明）：</strong>独立演示服务支持 PNG/JPG ≤ 128KB，服务端按最长边 256px 等比缩放推理返回 PNG，不留存上传图片；示例图效果不代表所有真实图片表现。</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">PyTorch</span>
-              <span class="badge">FastAPI</span>
-              <span class="badge">Docker · CloudBase</span>
-              <span class="badge">SOTS PSNR 28.05</span>
-            </div>
+            <p class="note-line" style="margin-top:0.85rem;">
+              离线 SOTS 评测：PSNR 28.05 dB / SSIM 0.9707。在线服务规格：PNG/JPG ≤ 128KB，最长边 256px 等比缩放推理，图片不留存。
+            </p>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <a class="btn btn--primary btn--sm" href="dehaze.html">进入交互对比与契约说明 ↗</a>
-              <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="打开独立在线演示 ↗" data-pending-label="在线演示暂未开放" data-link-class="btn btn--secondary btn--sm">
-                <a class="btn btn--secondary btn--sm" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">打开独立在线演示 ↗</a>
+              <a class="btn btn--primary btn--sm" href="dehaze.html">交互对比与接口契约</a>
+              <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="打开独立在线演示" data-pending-label="演示暂未开放" data-link-class="cta-link">
+                <a class="cta-link" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">打开独立在线演示</a>
               </span>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <div class="grid-2" style="gap:0.75rem;">
-              <figure class="media-frame" style="margin:0;">
-                <img src="assets/dehaze/hazy-480.webp" alt="去雾前的有雾图像样例" width="480" height="480" loading="lazy" />
-                <figcaption class="media-frame__caption"><span>原图 · 有雾</span><a href="assets/sample_hazy.jpg" target="_blank" rel="noopener noreferrer">原图 ↗</a></figcaption>
-              </figure>
-              <figure class="media-frame" style="margin:0;">
-                <img src="assets/dehaze/clear-480.webp" alt="SE-CGAN 去雾后的结果样例" width="480" height="480" loading="lazy" />
-                <figcaption class="media-frame__caption"><span>SE-CGAN 去雾后</span><a href="assets/sample_dehazed.png" target="_blank" rel="noopener noreferrer">原图 ↗</a></figcaption>
-              </figure>
-            </div>
-            <span class="mono" style="font-size:var(--text-xs);color:var(--ink-muted);">预生成真实模型输出样例；滑动交互对比见 <a href="dehaze.html">dehaze.html</a></span>
+          <div class="grid-2" style="gap:0.75rem;">
+            <figure style="margin:0;border-radius:var(--radius-md);overflow:hidden;background:var(--bg-alt);">
+              <img src="assets/dehaze/hazy-480.webp" alt="有雾原图" width="480" height="480" loading="lazy" />
+              <figcaption class="text-xs muted" style="padding:0.45rem 0.7rem;">原图 · <a href="assets/sample_hazy.jpg" target="_blank" rel="noopener noreferrer">查看原文件</a></figcaption>
+            </figure>
+            <figure style="margin:0;border-radius:var(--radius-md);overflow:hidden;background:var(--bg-alt);">
+              <img src="assets/dehaze/clear-480.webp" alt="SE-CGAN 去雾结果" width="480" height="480" loading="lazy" />
+              <figcaption class="text-xs muted" style="padding:0.45rem 0.7rem;">去雾后 · <a href="assets/sample_dehazed.png" target="_blank" rel="noopener noreferrer">查看原文件</a></figcaption>
+            </figure>
           </div>
         </article>
 
-        <!-- 06 NYC Taxi / IS6335 -->
-        <article class="work-dossier" id="nyc-taxi" data-work-item data-category="research" style="border-bottom:0;">
+        <!-- 06 NYC Taxi -->
+        <article class="work-row" id="nyc-taxi" data-work-item data-category="research" style="border-bottom:0;">
           <div>
-            <div class="card__meta">
-              <span>06 / CITYU IS6335 · 2026.11</span>
-              <span class="badge badge--cobalt">独立完成 · AI 辅助</span>
-            </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">纽约出租车运营分析与数据可视化</h2>
+            <div class="meta-line"><span>2026.11</span><span>CityU IS6335 · 独立完成 · AI 辅助</span></div>
+            <h2 class="section-title" style="margin-top:0.45rem;">纽约出租车运营分析与数据可视化</h2>
             <p class="card__body" style="margin-top:0.85rem;">
-              围绕“如果要在纽约开出租车，应重点关注哪些时段、区域与业务”展开分析。在 AI 辅助下独立完成问题定义、R 数据清洗与静态可视化、Python 关键指标复核及展示答辩材料整理。
+              使用 R（ggplot2 / sf / igraph）清洗纽约 TLC 2025 年 3 月 4,145,257 条黄车行程至 3,801,542 条有效记录，分析时段需求、区域收入、OD 客流、机场业务与小费构成，并用 Python 独立复核；另建 2015/2019/2021/2023/2025 五个代表年份各 3/6/9/12 月共 20 个月度观测（非连续、非全年）。
             </p>
-            <ul style="margin-top:0.85rem;">
-              <li><strong>数据范围与口径：</strong>主分析使用纽约 TLC 2025 年 3 月 <strong>4,145,257</strong> 条黄车行程记录，经 R 清洗保留 <strong>3,801,542</strong> 条有效行程；另整理 2015、2019、2021、2023、2025 五个代表年份各 3/6/9/12 月共 <strong>20 个月度记录数观测</strong>（非连续 20 个月、非全年）支持跨期对比。</li>
-              <li><strong>核心发现与边界：</strong>2025 年 3 月有效行程中，JFK 固定价单（<code>RatecodeID == 2</code>）<strong>有效行程占比 2.73%、票面毛收入占比 10.12%</strong>（分母为 <code>fare_amount</code>，区别于 <code>total_amount</code> 与净利润；是否更赚钱仍需等待时间、空驶与成本数据验证）。</li>
-            </ul>
-            <div class="badge-row" style="margin-top:1rem;">
-              <span class="badge">R</span>
-              <span class="badge">ggplot2</span>
-              <span class="badge">sf 地理分析</span>
-              <span class="badge">igraph OD 网络</span>
-              <span class="badge">Python 独立复核</span>
-            </div>
             <div class="btn-group" style="margin-top:1.25rem;">
-              <span data-service-slot="TAXI_TABLEAU_URL" data-active-label="打开 Tableau 交互展示 ↗" data-pending-label="Tableau 交互展示待接入" data-link-class="btn btn--primary btn--sm">
+              <span data-service-slot="TAXI_TABLEAU_URL" data-active-label="打开 Tableau 交互展示" data-pending-label="Tableau 交互展示待接入" data-link-class="btn btn--primary btn--sm">
                 <span class="service-pending" aria-disabled="true">Tableau 交互展示待接入</span>
               </span>
-              <a class="btn btn--ghost btn--sm" href="cv.html#projects">查看简历条目 ↗</a>
+              <a class="cta-link" href="cv.html#projects">简历条目</a>
             </div>
           </div>
-
-          <div class="work-dossier__visual">
-            <div class="card card--flat">
-              <span class="eyebrow">DATA &amp; VERIFICATION SNAPSHOT</span>
-              <div class="ledger" style="border-top:0;">
-                <div class="ledger__cell">
-                  <span class="ledger__label">2025.03 清洗留存</span>
-                  <span class="ledger__value">3,801,542</span>
-                  <span class="ledger__note">原始 4,145,257 条</span>
-                </div>
-                <div class="ledger__cell">
-                  <span class="ledger__label">跨期面板观测</span>
-                  <span class="ledger__value">20 个月</span>
-                  <span class="ledger__note">5 代表年份 × 3/6/9/12 月</span>
-                </div>
+          <div class="card">
+            <div class="stat-strip" style="border-top:0;padding-block:0;">
+              <div>
+                <span class="stat-item__num">3,801,542</span>
+                <span class="stat-item__label">2025.03 有效行程（原 4,145,257）</span>
               </div>
-              <div class="proof-stat">
-                <div>
-                  <div class="mono" style="font-size:0.72rem;color:var(--ink-muted);">JFK 固定价单（RatecodeID == 2 · Python 复核）</div>
-                  <div style="margin-top:0.25rem;font-weight:700;">有效行程占比 2.73% ｜ 票面毛收入（fare_amount）占比 10.12%</div>
-                </div>
+              <div>
+                <span class="stat-item__num">20 个月</span>
+                <span class="stat-item__label">5 代表年份 × 3/6/9/12 月</span>
               </div>
-              <p class="card__body" style="font-size:var(--text-xs);" data-service-status="TAXI_TABLEAU_URL" data-active-text="已完成 R 静态图表与分析；Tableau 交互展示已开放。" data-pending-text="已完成 R 静态图表、分析与展示材料；Tableau 个人交互可视化完成后将通过同一配置入口开放。">
-                已完成 R 静态图表、分析与展示材料；Tableau 个人交互可视化完成后将通过同一配置入口开放。
-              </p>
             </div>
+            <div style="padding-top:1rem;border-top:1px solid var(--line-subtle);">
+              <div class="big-metric"><span class="big-metric__accent">2.73%</span> / 10.12%</div>
+              <p class="text-sm muted" style="margin-top:0.35rem;">JFK 固定价单（<code>RatecodeID == 2</code>）：有效行程占比 2.73%、票面毛收入占比 10.12%（分母 <code>fare_amount</code>，非净利润；盈利性仍需等待时间与成本数据）。</p>
+            </div>
+            <p class="text-xs muted" data-service-status="TAXI_TABLEAU_URL" data-active-text="R 静态图表与 Tableau 交互展示均已就绪。" data-pending-text="已完成 R 静态图表与分析；Tableau 交互展示待接入。">
+              已完成 R 静态图表与分析；Tableau 交互展示待接入。
+            </p>
           </div>
         </article>
       </div>
     </section>
 
     <!-- 8 WeChat Articles -->
-    <section class="section section--bordered surface-subtle" id="wx" aria-labelledby="wx-heading">
+    <section class="section surface-alt" id="wx" aria-labelledby="wx-heading">
       <div class="container">
-        <div class="section-head section-head--split">
+        <div class="section-head">
           <div>
-            <span class="eyebrow">WECHAT EDITORIAL · 8 篇代表推文</span>
-            <h2 class="section-title" id="wx-heading">公众号代表作品</h2>
+            <span class="kicker">累计近 50 篇 · 阅读 10k+（文编 5 · 美编 3）</span>
+            <h2 class="section-title" id="wx-heading">公众号代表推文</h2>
           </div>
-          <p class="section-lead">
-            学生会新闻部部长任期内累计产出推文近 50 篇、累计阅读量 10k+（单篇最高 7000+，3 篇超 2000）。以下精选 8 篇代表作（文编 / 责任编辑 5 篇、美编 3 篇），点击可直达微信原文。
-          </p>
         </div>
 
         <div class="wx-grid">
           <a class="wx-card" href="https://mp.weixin.qq.com/s/Bn4-fViV33TYLHsL8V2Tqg" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w1.jpg" alt="毕业生特辑窦海波推文封面" width="640" height="272" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-cobalt);">文编 · 责任编辑｜华罗庚学院官方公众号</span>
-              <span class="wx-card__title">【毕业生特辑】窦海波——低头拉车，抬头看路</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">文编 · 华罗庚学院</span><span class="wx-card__title">【毕业生特辑】窦海波——低头拉车，抬头看路</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/2otn8EKwWw6X2R6eRwSpQw" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w2.jpg" alt="篮球常大杯推文封面" width="640" height="272" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-cobalt);">文编 · 责任编辑｜华罗庚学院官方公众号</span>
-              <span class="wx-card__title">【篮球常大杯】新的历史，由我们创造！</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">文编 · 华罗庚学院</span><span class="wx-card__title">【篮球常大杯】新的历史，由我们创造！</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/0dTZe7gymjFuOjVlIfJ3vw" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w3.jpg" alt="暑期实习日记推文封面" width="640" height="273" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-cobalt);">文编 · 责任编辑｜华罗庚学院官方公众号</span>
-              <span class="wx-card__title">【暑期加油站②】暑期实习日记</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">文编 · 华罗庚学院</span><span class="wx-card__title">【暑期加油站②】暑期实习日记</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/-TFmLNnZdMkgivTdldQ0sg" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w4.jpg" alt="新生特辑校园推文封面" width="640" height="272" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-cobalt);">文编 · 责任编辑｜华罗庚学院官方公众号</span>
-              <span class="wx-card__title">【新生特辑】去看看校园吧 就在这个国庆</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">文编 · 华罗庚学院</span><span class="wx-card__title">【新生特辑】去看看校园吧 就在这个国庆</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/z9P_gwvTAOJxT_MzTmPVcQ" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w5.jpg" alt="一线华闻以赛促学推文封面" width="640" height="273" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-cobalt);">文编 · 责任编辑｜华罗庚学院官方公众号</span>
-              <span class="wx-card__title">【一线华闻】以赛促学 “疫”起同行</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">文编 · 华罗庚学院</span><span class="wx-card__title">【一线华闻】以赛促学 “疫”起同行</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/NXqxCXMpqaJDm2ABzrMVFQ" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w6.jpg" alt="宁波工程学院杭州湾汽车学院案例推介封面" width="640" height="273" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-clay);">美编｜现代产业学院（教育部委托运营）</span>
-              <span class="wx-card__title">【典型】宁波工程学院杭州湾汽车学院案例推介</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">美编 · 现代产业学院</span><span class="wx-card__title">【典型】宁波工程学院杭州湾汽车学院案例推介</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/Y8-2smrcAndDLQ6BBs83Aw" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w7.jpg" alt="华东理工大学现代生物医药产业联合学院案例推介封面" width="640" height="273" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-clay);">美编｜现代产业学院（教育部委托运营）</span>
-              <span class="wx-card__title">【典型】华东理工大学现代生物医药产业联合学院案例推介</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">美编 · 现代产业学院</span><span class="wx-card__title">【典型】华东理工大学现代生物医药产业联合学院案例推介</span></div>
           </a>
-
           <a class="wx-card" href="https://mp.weixin.qq.com/s/2cded3dgiGJMzlz9lGpQEA" target="_blank" rel="noopener noreferrer">
             <div class="wx-card__thumb"><img src="assets/wx/w8.jpg" alt="南昌航空大学航空制造产业学院案例推介封面" width="640" height="272" loading="lazy" /></div>
-            <div class="wx-card__body">
-              <span class="mono" style="font-size:0.7rem;color:var(--accent-clay);">美编｜现代产业学院（教育部委托运营）</span>
-              <span class="wx-card__title">【动态】南昌航空大学航空制造产业学院案例推介</span>
-            </div>
+            <div class="wx-card__body"><span class="text-xs muted">美编 · 现代产业学院</span><span class="wx-card__title">【动态】南昌航空大学航空制造产业学院案例推介</span></div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 12 Certificates Wall -->
+    <!-- 12 Certificates -->
     <section class="section" id="certs" aria-labelledby="certs-heading">
       <div class="container">
-        <div class="section-head section-head--split">
+        <div class="section-head">
           <div>
-            <span class="eyebrow">CERTIFICATES · 12 张原件档案</span>
-            <h2 class="section-title" id="certs-heading">证书原件墙</h2>
+            <span class="kicker">证件号已打码 · CET-6 552 / CET-4 571 备索</span>
+            <h2 class="section-title" id="certs-heading">证书原件 (12)</h2>
           </div>
-          <p class="section-lead">
-            包含 CDA 数据分析师、计算机三级、证券从业两科、雅思 7.0、全国大学生英语竞赛、普通话、奖学金与学生工作荣誉（证书证件号码均已打码；CET-6 552 / CET-4 571 成绩单备索）。点击任意卡片查看大图。
-          </p>
         </div>
 
         <div class="cert-grid">
           <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/ielts.jpg" data-lightbox-caption="雅思成绩单 · 总分 7.0（听 8.5 / 读 7 / 写 6 / 口 6）">
             <span class="cert-card__img"><img src="assets/certs/ielts.jpg" alt="雅思成绩单" width="798" height="1100" loading="lazy" /></span>
-            <span class="cert-card__label">雅思成绩单 · 总分 7.0</span>
+            <span class="cert-card__label">雅思 · 总分 7.0</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/cda.jpg" data-lightbox-caption="CDA 数据分析师 Level I 证书">
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/cda.jpg" data-lightbox-caption="CDA 数据分析师 Level I">
             <span class="cert-card__img"><img src="assets/certs/cda.jpg" alt="CDA 数据分析师一级证书" width="1100" height="778" loading="lazy" /></span>
             <span class="cert-card__label">CDA 数据分析师 · 一级</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/jisuanji3.jpg" data-lightbox-caption="全国计算机等级考试三级（数据库技术）证书">
-            <span class="cert-card__img"><img src="assets/certs/jisuanji3.jpg" alt="全国计算机等级考试三级数据库技术证书" width="1100" height="778" loading="lazy" /></span>
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/jisuanji3.jpg" data-lightbox-caption="全国计算机等级考试三级（数据库技术）">
+            <span class="cert-card__img"><img src="assets/certs/jisuanji3.jpg" alt="计算机三级数据库技术证书" width="1100" height="778" loading="lazy" /></span>
             <span class="cert-card__label">计算机三级 · 数据库技术</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/securities_market.jpg" data-lightbox-caption="证券从业 · 金融市场基础知识 64.5 分">
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/securities_market.jpg" data-lightbox-caption="证券从业 · 金融市场基础知识 64.5">
             <span class="cert-card__img"><img src="assets/certs/securities_market.jpg" alt="金融市场基础知识成绩单" width="1100" height="778" loading="lazy" /></span>
             <span class="cert-card__label">证券从业 · 金融市场基础 64.5</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/securities_law.jpg" data-lightbox-caption="证券从业 · 证券市场基本法律法规 62 分">
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/securities_law.jpg" data-lightbox-caption="证券从业 · 证券市场基本法律法规 62">
             <span class="cert-card__img"><img src="assets/certs/securities_law.jpg" alt="证券市场基本法律法规成绩单" width="1100" height="778" loading="lazy" /></span>
             <span class="cert-card__label">证券从业 · 法律法规 62</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/neccs2023.jpg" data-lightbox-caption="2023 年全国大学生英语竞赛 C 类二等奖">
-            <span class="cert-card__img"><img src="assets/certs/neccs2023.jpg" alt="2023 全国大学生英语竞赛二等奖" width="801" height="1100" loading="lazy" /></span>
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/neccs2023.jpg" data-lightbox-caption="2023 全国大学生英语竞赛 C 类二等奖">
+            <span class="cert-card__img"><img src="assets/certs/neccs2023.jpg" alt="2023 英语竞赛二等奖" width="801" height="1100" loading="lazy" /></span>
             <span class="cert-card__label">英语竞赛 C 类二等奖 · 2023</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/neccs2022.jpg" data-lightbox-caption="2022 年全国大学生英语竞赛 C 类二等奖">
-            <span class="cert-card__img"><img src="assets/certs/neccs2022.jpg" alt="2022 全国大学生英语竞赛二等奖" width="844" height="1100" loading="lazy" /></span>
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/neccs2022.jpg" data-lightbox-caption="2022 全国大学生英语竞赛 C 类二等奖">
+            <span class="cert-card__img"><img src="assets/certs/neccs2022.jpg" alt="2022 英语竞赛二等奖" width="844" height="1100" loading="lazy" /></span>
             <span class="cert-card__label">英语竞赛 C 类二等奖 · 2022</span>
           </button>
           <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/scholarship2024.jpg" data-lightbox-caption="2023-2024 学年校综合评测三等奖学金">
-            <span class="cert-card__img"><img src="assets/certs/scholarship2024.jpg" alt="2023-2024 学年三等奖学金" width="1100" height="772" loading="lazy" /></span>
-            <span class="cert-card__label">校综合三等奖学金 · 2023-2024</span>
+            <span class="cert-card__img"><img src="assets/certs/scholarship2024.jpg" alt="2023-2024 奖学金" width="1100" height="772" loading="lazy" /></span>
+            <span class="cert-card__label">校三等奖学金 · 2023-2024</span>
           </button>
           <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/scholarship2022.jpg" data-lightbox-caption="2021-2022 学年校综合评测三等奖学金">
-            <span class="cert-card__img"><img src="assets/certs/scholarship2022.jpg" alt="2021-2022 学年三等奖学金" width="1100" height="778" loading="lazy" /></span>
-            <span class="cert-card__label">校综合三等奖学金 · 2021-2022</span>
+            <span class="cert-card__img"><img src="assets/certs/scholarship2022.jpg" alt="2021-2022 奖学金" width="1100" height="778" loading="lazy" /></span>
+            <span class="cert-card__label">校三等奖学金 · 2021-2022</span>
           </button>
           <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/appointment.jpg" data-lightbox-caption="华罗庚学院学生会新闻部部长聘书">
-            <span class="cert-card__img"><img src="assets/certs/appointment.jpg" alt="学生会新闻部部长聘书" width="825" height="1100" loading="lazy" /></span>
-            <span class="cert-card__label">新闻部部长 · 聘书</span>
+            <span class="cert-card__img"><img src="assets/certs/appointment.jpg" alt="新闻部部长聘书" width="825" height="1100" loading="lazy" /></span>
+            <span class="cert-card__label">新闻部部长聘书</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/advanced.jpg" data-lightbox-caption="2021-2022 学年院学生会「先进个人」奖">
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/advanced.jpg" data-lightbox-caption="2021-2022 学年院学生会先进个人">
             <span class="cert-card__img"><img src="assets/certs/advanced.jpg" alt="院学生会先进个人奖" width="1100" height="784" loading="lazy" /></span>
-            <span class="cert-card__label">院学生会「先进个人」</span>
+            <span class="cert-card__label">院学生会先进个人</span>
           </button>
-          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/putonghua.jpg" data-lightbox-caption="普通话水平测试二级乙等证书">
-            <span class="cert-card__img"><img src="assets/certs/putonghua.jpg" alt="普通话水平测试二级乙等证书" width="1100" height="775" loading="lazy" /></span>
+          <button type="button" class="cert-card" data-lightbox-group="certs" data-lightbox-src="assets/certs/putonghua.jpg" data-lightbox-caption="普通话水平测试二级乙等">
+            <span class="cert-card__img"><img src="assets/certs/putonghua.jpg" alt="普通话二级乙等证书" width="1100" height="775" loading="lazy" /></span>
             <span class="cert-card__label">普通话 · 二级乙等</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Docs & Downloads -->
-    <section class="section section--bordered surface-subtle" id="docs" aria-labelledby="docs-heading">
+    <section class="section surface-alt" id="docs" aria-labelledby="docs-heading">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">MATERIALS · 继续深入了解</span>
-          <h2 class="section-title" id="docs-heading">简历与材料入口</h2>
-        </div>
-        <div class="grid-4">
-          <a class="card card--interactive" href="cv.html" style="text-decoration:none;color:inherit;">
-            <span class="eyebrow">CV · 在线履历</span>
-            <h3 style="font-size:var(--text-lg);">一页看完完整记录</h3>
-            <p class="card__body">教育、五段实习、六项项目、技能证书与荣誉。</p>
-          </a>
-          <a class="card card--interactive" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf" style="text-decoration:none;color:inherit;">
-            <span class="eyebrow">RESUME · 中文版</span>
-            <h3 style="font-size:var(--text-lg);">下载中文 PDF ↓</h3>
-            <p class="card__body">已同步四个工具项目与 IS6335 项目。</p>
-          </a>
-          <a class="card card--interactive" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf" style="text-decoration:none;color:inherit;">
-            <span class="eyebrow">RESUME · ENGLISH</span>
-            <h3 style="font-size:var(--text-lg);">下载英文 PDF ↓</h3>
-            <p class="card__body">原有通用英文版本，适配外企及英文岗位。</p>
-          </a>
-          <a class="card card--interactive" href="experience.html" style="text-decoration:none;color:inherit;">
-            <span class="eyebrow">CASES · 经历拆解</span>
-            <h3 style="font-size:var(--text-lg);">看逐段实习过程</h3>
-            <p class="card__body">和宏职责方向、四段已完成实习与工程落地。</p>
-          </a>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem;">
+          <h2 class="section-title" id="docs-heading" style="font-size:var(--text-xl);">简历下载</h2>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="cv.html">在线简历</a>
+            <a class="btn btn--outline" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">中文 PDF（最新版）</a>
+            <a class="btn btn--subtle" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">English CV（通用版）</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <nav class="page-pager" aria-label="页面前后跳转">
+    <nav class="page-pager" aria-label="页面跳转">
       <div class="container page-pager__inner">
-        <a class="pager-card" href="experience.html">
-          <span class="pager-card__kicker">← 上一页</span>
-          <span class="pager-card__title">实习与校园经历</span>
-        </a>
-        <a class="pager-card pager-card--next" href="cv.html">
-          <span class="pager-card__kicker">继续阅读 →</span>
-          <span class="pager-card__title">在线简历 CV</span>
-        </a>
+        <a class="pager-link" href="experience.html">‹ 实习与校园经历</a>
+        <a class="pager-link" href="cv.html">在线简历 ›</a>
       </div>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:0;">
-        <span>© 2026 胡睿杰 HU RUIJIE</span>
-        <div class="btn-group">
-          <a href="data-case.html">数据判断案例</a>
-          <a href="dehaze.html">去雾实验</a>
-          <a href="contact.html">联系我</a>
-        </div>
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 胡睿杰</span>
+        <nav class="footer-nav"><a href="data-case.html">数据案例</a><a href="dehaze.html">去雾实验</a><a href="contact.html">联系</a></nav>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=20261120"></script>
-  <script type="module" src="js/lightbox.js?v=20261120"></script>
+  <script type="module" src="js/main.js?v=20261120r2"></script>
+  <script type="module" src="js/lightbox.js?v=20261120r2"></script>
 </body>
 </html>

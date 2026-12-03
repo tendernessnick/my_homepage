@@ -3,27 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>摄影与生活档案 · 胡睿杰 HU RUIJIE</title>
-  <meta name="description" content="胡睿杰数据之外的生活档案：12 帧个人摄影作品、网球协会社长与剪辑创作、电影番剧书架与常听歌单。" />
+  <title>生活与摄影 · 胡睿杰 HU RUIJIE</title>
+  <meta name="description" content="胡睿杰的 12 帧摄影作品、网球与剪辑日常、电影番剧书籍与歌单。" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120" />
-  <link rel="stylesheet" href="css/base.css?v=20261120" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120" />
-  <link rel="stylesheet" href="css/components.css?v=20261120" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文内容</a>
+  <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="index.html">
-        <span class="brand-mark__monogram" aria-hidden="true">HR</span>
-        <span class="brand-mark__text">
-          <span class="brand-mark__name">胡睿杰</span>
-          <span class="brand-mark__sub">HU RUIJIE · 2026</span>
-        </span>
-      </a>
+      <a class="brand-mark" href="index.html">胡睿杰</a>
       <nav class="site-nav" aria-label="主导航">
         <a class="site-nav__link" href="index.html">首页</a>
         <a class="site-nav__link" href="about.html">关于</a>
@@ -34,35 +28,32 @@
         <a class="site-nav__link" href="contact.html">联系</a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-cmd-open aria-label="站内快速索引">
-          <span>索引</span>
-          <kbd class="icon-btn__kbd">Ctrl K</kbd>
+        <button type="button" class="nav-icon-btn" data-cmd-open aria-label="搜索">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
-        <a class="icon-btn lang-pill" href="en.html" lang="en">EN</a>
-        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
+        <a class="nav-icon-btn" href="en.html" lang="en">EN</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="菜单">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 5.5h13M2.5 12.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer" hidden>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="移动端导航">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="导航菜单">
       <div class="mobile-drawer__head">
-        <span class="brand-mark__name">胡睿杰 · HU RUIJIE</span>
-        <button type="button" class="icon-btn" data-drawer-close>关闭</button>
+        <span style="font-weight:600;">胡睿杰</span>
+        <button type="button" class="nav-icon-btn" data-drawer-close>关闭</button>
       </div>
-      <nav class="mobile-drawer__nav" aria-label="移动端主导航">
-        <a class="mobile-drawer__link" href="index.html"><span>首页</span><span class="mono">00</span></a>
-        <a class="mobile-drawer__link" href="about.html"><span>关于我</span><span class="mono">01</span></a>
-        <a class="mobile-drawer__link" href="experience.html"><span>实习与校园经历</span><span class="mono">02</span></a>
-        <a class="mobile-drawer__link" href="works.html"><span>作品与研究</span><span class="mono">03</span></a>
-        <a class="mobile-drawer__link" href="cv.html"><span>在线简历</span><span class="mono">04</span></a>
-        <a class="mobile-drawer__link" href="life.html" aria-current="page"><span>摄影与生活</span><span class="mono">05</span></a>
-        <a class="mobile-drawer__link" href="contact.html"><span>联系我</span><span class="mono">06</span></a>
-        <a class="mobile-drawer__link" href="en.html" lang="en"><span>English Brief</span><span class="mono">EN</span></a>
+      <nav class="mobile-drawer__nav" aria-label="移动端导航">
+        <a class="mobile-drawer__link" href="index.html">首页</a>
+        <a class="mobile-drawer__link" href="about.html">关于</a>
+        <a class="mobile-drawer__link" href="experience.html">经历</a>
+        <a class="mobile-drawer__link" href="works.html">作品</a>
+        <a class="mobile-drawer__link" href="cv.html">简历</a>
+        <a class="mobile-drawer__link" href="life.html" aria-current="page">生活</a>
+        <a class="mobile-drawer__link" href="contact.html">联系</a>
+        <a class="mobile-drawer__link" href="en.html" lang="en">English</a>
       </nav>
     </div>
   </div>
@@ -70,166 +61,122 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">05 / LIFE · FIELD NOTES</span>
-        <h1 class="page-hero__title">换一种视角，继续观察。</h1>
-        <p class="page-hero__lead">
-          网球、摄影和剪辑，是数据之外的几种日常。上海出发，目前在深圳实习；喜欢带着相机压马路，也把一些反复翻看的电影、番剧、书和歌留在这里。
-        </p>
-        <div class="jump-pills">
-          <a class="jump-pill" href="#gallery">镜头片刻 (12 帧) ↓</a>
-          <a class="jump-pill" href="#places">拍摄场景与花絮 ↓</a>
-          <a class="jump-pill" href="#friend">球场与剪辑台 ↓</a>
-          <a class="jump-pill" href="#media">片单与书架 ↓</a>
-          <a class="jump-pill" href="#listening">歌单常客 ↓</a>
-        </div>
-
-        <figure class="life-hero-banner" style="margin:1.75rem 0 0;">
-          <img src="assets/intro-hero.jpg" alt="上海外滩蓝调时刻，眺望黄浦江对岸天际线" width="1920" height="1200" loading="eager" />
+        <span class="kicker">网球 · 摄影 · 剪辑</span>
+        <h1 class="page-hero__title">生活与影像</h1>
+        <figure class="life-hero-banner" style="margin-bottom:0;">
+          <img src="assets/intro-hero.jpg" alt="上海外滩蓝调时刻" width="1920" height="1200" loading="eager" />
         </figure>
       </div>
     </section>
 
-    <!-- 12 Frames Photography Gallery -->
-    <section class="section" id="gallery" aria-labelledby="photos-title">
+    <section class="section section--tight" id="gallery" aria-labelledby="photos-title">
       <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <span class="eyebrow">12 FRAMES · 镜头里的片刻</span>
-            <h2 class="section-title" id="photos-title">街头、日落、旅途与偶然遇见的日常</h2>
-          </div>
-          <p class="section-lead">
-            点击任意照片查看大图，支持键盘左右方向键切换、按 Esc 关闭并回到原位置。
-          </p>
+        <div class="section-head">
+          <h2 class="section-title" id="photos-title">摄影 (12)</h2>
         </div>
 
         <div class="photo-grid" id="shots">
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-01.jpg" data-lightbox-caption="01 / 日常 · 躺在木地板上休息">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-01.jpg" data-lightbox-caption="躺在木地板上休息">
             <span class="photo-card__img"><img src="assets/life/life-01.jpg" alt="躺在木地板上休息" width="933" height="1400" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>躺在木地板上休息</span><span class="mono">01</span></span>
+            <span class="photo-card__cap">躺在木地板上休息</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-02.jpg" data-lightbox-caption="02 / 秋叶 · 秋日金黄的树叶与古塔">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-02.jpg" data-lightbox-caption="秋日金黄的树叶">
             <span class="photo-card__img"><img src="assets/life/life-02.jpg" alt="秋日金黄的树叶" width="1400" height="788" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>秋日金黄的树叶</span><span class="mono">02</span></span>
+            <span class="photo-card__cap">秋日金黄的树叶</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-03.jpg" data-lightbox-caption="03 / 银杏 · 银杏树下的古建长廊">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-03.jpg" data-lightbox-caption="银杏树下的古建长廊">
             <span class="photo-card__img"><img src="assets/life/life-03.jpg" alt="银杏树下的古建长廊" width="1400" height="596" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>银杏树下的古建长廊</span><span class="mono">03</span></span>
+            <span class="photo-card__cap">银杏树下的古建长廊</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-04.jpg" data-lightbox-caption="04 / 海岸线 · 俯瞰海岸线">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-04.jpg" data-lightbox-caption="俯瞰海岸线">
             <span class="photo-card__img"><img src="assets/life/life-04.jpg" alt="俯瞰海岸线" width="1400" height="933" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>俯瞰海岸线</span><span class="mono">04</span></span>
+            <span class="photo-card__cap">俯瞰海岸线</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-05.jpg" data-lightbox-caption="05 / 海边 · 黑白色调的海边">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-05.jpg" data-lightbox-caption="黑白色调的海边">
             <span class="photo-card__img"><img src="assets/life/life-05.jpg" alt="黑白色调的海边" width="933" height="1400" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>黑白色调的海边</span><span class="mono">05</span></span>
+            <span class="photo-card__cap">黑白色调的海边</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-06.jpg" data-lightbox-caption="06 / 日落 · 日落下的剪影">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-06.jpg" data-lightbox-caption="日落下的剪影">
             <span class="photo-card__img"><img src="assets/life/life-06.jpg" alt="日落下的剪影" width="1400" height="933" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>日落下的剪影</span><span class="mono">06</span></span>
+            <span class="photo-card__cap">日落下的剪影</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-07.jpg" data-lightbox-caption="07 / 街头 · 街头的气球摊">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-07.jpg" data-lightbox-caption="街头的气球摊">
             <span class="photo-card__img"><img src="assets/life/life-07.jpg" alt="街头的气球摊" width="933" height="1400" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>街头的气球摊</span><span class="mono">07</span></span>
+            <span class="photo-card__cap">街头的气球摊</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-08.jpg" data-lightbox-caption="08 / 猫 · 路边遇见的猫">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-08.jpg" data-lightbox-caption="路边遇见的猫">
             <span class="photo-card__img"><img src="assets/life/life-08.jpg" alt="路边遇见的猫" width="1400" height="933" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>路边遇见的猫</span><span class="mono">08</span></span>
+            <span class="photo-card__cap">路边遇见的猫</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-09.jpg" data-lightbox-caption="09 / 画摊 · 街边画像师">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-09.jpg" data-lightbox-caption="街边画像师">
             <span class="photo-card__img"><img src="assets/life/life-09.jpg" alt="街边画像师" width="1050" height="1400" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>街边画像师</span><span class="mono">09</span></span>
+            <span class="photo-card__cap">街边画像师</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-10.jpg" data-lightbox-caption="10 / 列车 · 行驶中的列车窗外">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-10.jpg" data-lightbox-caption="行驶中的列车窗外">
             <span class="photo-card__img"><img src="assets/life/life-10.jpg" alt="行驶中的列车窗外" width="1400" height="788" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>行驶中的列车窗外</span><span class="mono">10</span></span>
+            <span class="photo-card__cap">行驶中的列车窗外</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-11.jpg" data-lightbox-caption="11 / 夜拍 · 夜晚街头拍摄">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-11.jpg" data-lightbox-caption="夜晚街头拍摄">
             <span class="photo-card__img"><img src="assets/life/life-11.jpg" alt="夜晚街头拍摄" width="933" height="1400" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>夜晚街头拍摄</span><span class="mono">11</span></span>
+            <span class="photo-card__cap">夜晚街头拍摄</span>
           </button>
-          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-12.jpg" data-lightbox-caption="12 / 滑雪 · 雪场滑雪">
+          <button type="button" class="photo-card" data-lightbox-group="life-photos" data-lightbox-src="assets/life/life-12.jpg" data-lightbox-caption="雪场滑雪">
             <span class="photo-card__img"><img src="assets/life/life-12.jpg" alt="雪场滑雪" width="1400" height="933" loading="lazy" /></span>
-            <span class="photo-card__cap"><span>雪场滑雪</span><span class="mono">12</span></span>
+            <span class="photo-card__cap">雪场滑雪</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Places & Candid Moments -->
-    <section class="section section--bordered surface-subtle" id="places" aria-labelledby="places-title">
+    <section class="section surface-alt" id="places" aria-labelledby="places-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">FIELD SCENES · 镜头跟着日常走</span>
-          <h2 class="section-title" id="places-title">从街头巷尾到海岸与雪场</h2>
-          <p class="section-lead">古镇园林、海岸线、街头巷尾、列车窗外与雪场——镜头跟着日常换场地，以下为几张拍摄途中的记录。</p>
+          <h2 class="section-title" id="places-title">拍摄途中</h2>
         </div>
-
         <div class="grid-4">
-          <div class="media-frame" style="aspect-ratio:3/4;">
-            <img src="assets/life/life-p1.jpg" alt="手持相机走在林荫小径" width="675" height="900" loading="lazy" />
-          </div>
-          <div class="media-frame" style="aspect-ratio:3/4;">
-            <img src="assets/life/life-p2.jpg" alt="海边礁石留影" width="675" height="900" loading="lazy" />
-          </div>
-          <div class="media-frame" style="aspect-ratio:3/4;">
-            <img src="assets/life/life-p3.jpg" alt="雪场手持相机观察" width="675" height="900" loading="lazy" />
-          </div>
-          <div class="media-frame" style="aspect-ratio:3/4;">
-            <img src="assets/life/life-p4.jpg" alt="背着相机包逛市集" width="675" height="900" loading="lazy" />
-          </div>
+          <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;"><img src="assets/life/life-p1.jpg" alt="手持相机走在林荫小径" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" /></div>
+          <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;"><img src="assets/life/life-p2.jpg" alt="海边礁石留影" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" /></div>
+          <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;"><img src="assets/life/life-p3.jpg" alt="雪场手持相机" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" /></div>
+          <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4;"><img src="assets/life/life-p4.jpg" alt="背着相机包逛市集" width="675" height="900" style="width:100%;height:100%;object-fit:cover;" loading="lazy" /></div>
         </div>
       </div>
     </section>
 
-    <!-- Tennis, Editing & Connection -->
     <section class="section" id="friend" aria-labelledby="daily-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">OFF SCREEN · 球场与剪辑台</span>
-          <h2 class="section-title" id="daily-title">运动、创作与交流</h2>
+          <h2 class="section-title" id="daily-title">日常兴趣</h2>
         </div>
-
         <div class="grid-3">
           <article class="card">
-            <span class="eyebrow">01 / SPORT</span>
-            <h3 class="card__title">在球场换脑子</h3>
-            <p class="card__body">曾任常州大学网球协会社长，组织周训也参与校级比赛执裁。约球、聊装备都可以，也因此生长出了香港 57 片球场的天气助手。</p>
-            <div class="card__foot"><a href="works.html#weather-helper">看看网球天气助手 ↗</a></div>
+            <h3 class="card__title">网球</h3>
+            <p class="card__body">曾任校网球协会社长，组织训练并参与校级比赛执裁。</p>
+            <div class="card__foot"><a class="cta-link" href="works.html#weather-helper">网球天气助手</a></div>
           </article>
-
           <article class="card">
-            <span class="eyebrow">02 / CREATE</span>
-            <h3 class="card__title">把画面整理成故事</h3>
-            <p class="card__body">使用 PR / 剪映剪辑视频，Lightroom / Photoshop 修图。曾任校园新闻部部长，参与两个官方公众号的内容策划与美编排版。</p>
-            <div class="card__foot"><a href="works.html#wx">看看做过的代表推文 ↗</a></div>
+            <h3 class="card__title">摄影与剪辑</h3>
+            <p class="card__body">PR / 剪映视频剪辑、Lightroom / Photoshop 修图，曾任学院新闻部部长。</p>
+            <div class="card__foot"><a class="cta-link" href="works.html#wx">代表推文</a></div>
           </article>
-
           <article class="card">
-            <span class="eyebrow">03 / CONNECT</span>
-            <h3 class="card__title">从一个共同话题开始</h3>
-            <p class="card__body">约球、摄影、剪辑或求职交流都欢迎。上海出发，目前在深圳实习；英语可作为交流语言（雅思 7.0）。</p>
-            <div class="card__foot"><a href="contact.html">打个招呼 ↗</a></div>
+            <h3 class="card__title">交流</h3>
+            <p class="card__body">上海出发，现于深圳实习；英语可作交流语言（雅思 7.0）。</p>
+            <div class="card__foot"><a class="cta-link" href="contact.html">联系我</a></div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Books, Films, Series & Music -->
-    <section class="section section--bordered surface-subtle" id="media" aria-labelledby="shelf-title">
+    <section class="section surface-alt" id="media" aria-labelledby="shelf-title">
       <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <span class="eyebrow">ON THE SHELF · 04 FILMS · 03 SERIES · 03 BOOKS</span>
-            <h2 class="section-title" id="shelf-title">片单和书架</h2>
+        <div class="section-head">
+          <h2 class="section-title" id="shelf-title">片单与书架</h2>
+          <div class="filter-bar" data-filter-group data-filter-target="[data-media-item]" role="group" aria-label="筛选书影音">
+            <button type="button" class="filter-btn" data-filter-value="all" aria-pressed="true">全部</button>
+            <button type="button" class="filter-btn" data-filter-value="film" aria-pressed="false">电影</button>
+            <button type="button" class="filter-btn" data-filter-value="series" aria-pressed="false">番剧</button>
+            <button type="button" class="filter-btn" data-filter-value="book" aria-pressed="false">书籍</button>
           </div>
-          <p class="section-lead">科幻、竞速、战争传记大片都看，番剧补日常；书架上科幻、推理与纪实经典居多。</p>
-        </div>
-
-        <div class="filter-bar" style="margin-bottom:1.5rem;" data-filter-group data-filter-target="[data-media-item]" role="group" aria-label="按类型筛选片单书架">
-          <button type="button" class="filter-btn" data-filter-value="all" aria-pressed="true">全部 (10)</button>
-          <button type="button" class="filter-btn" data-filter-value="film" aria-pressed="false">电影 (4)</button>
-          <button type="button" class="filter-btn" data-filter-value="series" aria-pressed="false">番剧 (3)</button>
-          <button type="button" class="filter-btn" data-filter-value="book" aria-pressed="false">书籍 (3)</button>
         </div>
 
         <div class="media-shelf">
@@ -263,79 +210,56 @@
           </article>
           <article class="media-tile" data-media-item data-category="book">
             <div class="media-tile__poster"><img src="assets/media/three-body.jpg" alt="《三体》封面" width="480" height="720" loading="lazy" /></div>
-            <div class="media-tile__meta"><span class="media-tile__title">《三体》</span><span class="media-tile__sub">书籍 · 刘慈欣</span></div>
+            <div class="media-tile__meta"><span class="media-tile__title">《三体》</span><span class="media-tile__sub">刘慈欣</span></div>
           </article>
           <article class="media-tile" data-media-item data-category="book">
             <div class="media-tile__poster"><img src="assets/media/baiyexing.jpg" alt="《白夜行》封面" width="480" height="720" loading="lazy" /></div>
-            <div class="media-tile__meta"><span class="media-tile__title">《白夜行》</span><span class="media-tile__sub">书籍 · 东野圭吾</span></div>
+            <div class="media-tile__meta"><span class="media-tile__title">《白夜行》</span><span class="media-tile__sub">东野圭吾</span></div>
           </article>
           <article class="media-tile" data-media-item data-category="book">
             <div class="media-tile__poster"><img src="assets/media/linhai-xueyuan.jpg" alt="《林海雪原》封面" width="480" height="720" loading="lazy" /></div>
-            <div class="media-tile__meta"><span class="media-tile__title">《林海雪原》</span><span class="media-tile__sub">书籍 · 曲波</span></div>
+            <div class="media-tile__meta"><span class="media-tile__title">《林海雪原》</span><span class="media-tile__sub">曲波</span></div>
           </article>
         </div>
 
-        <!-- Listening -->
         <div id="listening" style="margin-top:3rem;">
-          <div class="section-head" style="margin-bottom:1.25rem;">
-            <span class="eyebrow">PLAYLIST · 歌单常客</span>
-            <h3 class="section-title" id="listening-title" style="font-size:var(--text-xl);">循环列表里的三首歌</h3>
-          </div>
+          <h3 class="card__title" id="listening-title" style="margin-bottom:1.15rem;">歌单</h3>
           <div class="grid-3">
-            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;">
-              <img src="assets/media/aicuo.jpg" alt="王力宏歌曲封面" width="76" height="76" style="width:76px;height:76px;border-radius:8px;object-fit:cover;flex-shrink:0;" loading="lazy" />
-              <div>
-                <h4 style="font-size:var(--text-base);">爱错</h4>
-                <p class="media-tile__sub">王力宏</p>
-              </div>
+            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;padding:1rem;">
+              <img src="assets/media/aicuo.jpg" alt="王力宏歌曲封面" width="64" height="64" style="width:64px;height:64px;border-radius:10px;object-fit:cover;flex-shrink:0;" loading="lazy" />
+              <div><strong>爱错</strong><div class="text-xs muted">王力宏</div></div>
             </article>
-            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;">
-              <img src="assets/media/baby.jpg" alt="Baby 单曲封面" width="76" height="76" style="width:76px;height:76px;border-radius:8px;object-fit:cover;flex-shrink:0;" loading="lazy" />
-              <div>
-                <h4 style="font-size:var(--text-base);">Baby</h4>
-                <p class="media-tile__sub">Justin Bieber</p>
-              </div>
+            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;padding:1rem;">
+              <img src="assets/media/baby.jpg" alt="Baby 单曲封面" width="64" height="64" style="width:64px;height:64px;border-radius:10px;object-fit:cover;flex-shrink:0;" loading="lazy" />
+              <div><strong>Baby</strong><div class="text-xs muted">Justin Bieber</div></div>
             </article>
-            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;">
-              <img src="assets/media/wedonttalkanymore.jpg" alt="We Don't Talk Anymore 单曲封面" width="76" height="76" style="width:76px;height:76px;border-radius:8px;object-fit:cover;flex-shrink:0;" loading="lazy" />
-              <div>
-                <h4 style="font-size:var(--text-base);">We Don't Talk Anymore</h4>
-                <p class="media-tile__sub">Charlie Puth</p>
-              </div>
+            <article class="card" style="flex-direction:row;align-items:center;gap:1rem;padding:1rem;">
+              <img src="assets/media/wedonttalkanymore.jpg" alt="We Don't Talk Anymore 单曲封面" width="64" height="64" style="width:64px;height:64px;border-radius:10px;object-fit:cover;flex-shrink:0;" loading="lazy" />
+              <div><strong>We Don't Talk Anymore</strong><div class="text-xs muted">Charlie Puth</div></div>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <nav class="page-pager" aria-label="页面前后跳转">
+    <nav class="page-pager" aria-label="页面跳转">
       <div class="container page-pager__inner">
-        <a class="pager-card" href="cv.html">
-          <span class="pager-card__kicker">← 上一页</span>
-          <span class="pager-card__title">在线简历 CV</span>
-        </a>
-        <a class="pager-card pager-card--next" href="contact.html">
-          <span class="pager-card__kicker">继续阅读 →</span>
-          <span class="pager-card__title">联系我</span>
-        </a>
+        <a class="pager-link" href="cv.html">‹ 简历</a>
+        <a class="pager-link" href="contact.html">联系 ›</a>
       </div>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:0;">
-        <span>© 2026 胡睿杰 HU RUIJIE</span>
-        <div class="btn-group">
-          <a href="index.html">回到主页</a>
-          <a href="works.html">全部作品</a>
-          <a href="contact.html">联系我</a>
-        </div>
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 胡睿杰</span>
+        <nav class="footer-nav"><a href="index.html">首页</a><a href="works.html">作品</a><a href="contact.html">联系</a></nav>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=20261120"></script>
-  <script type="module" src="js/lightbox.js?v=20261120"></script>
+  <script type="module" src="js/main.js?v=20261120r2"></script>
+  <script type="module" src="js/lightbox.js?v=20261120r2"></script>
 </body>
 </html>

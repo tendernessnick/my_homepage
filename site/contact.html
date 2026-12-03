@@ -3,27 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>联系我 · 胡睿杰 HU RUIJIE</title>
-  <meta name="description" content="联系胡睿杰（HU RUIJIE）：邮箱 921458257@qq.com、电话 18916647173、微信 nick921458257、GitHub 与中英文 PDF 简历下载。" />
+  <title>联系 · 胡睿杰 HU RUIJIE</title>
+  <meta name="description" content="联系胡睿杰：邮箱 921458257@qq.com、电话 18916647173、微信 nick921458257、GitHub 与简历下载。" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120" />
-  <link rel="stylesheet" href="css/base.css?v=20261120" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120" />
-  <link rel="stylesheet" href="css/components.css?v=20261120" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文内容</a>
+  <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="index.html">
-        <span class="brand-mark__monogram" aria-hidden="true">HR</span>
-        <span class="brand-mark__text">
-          <span class="brand-mark__name">胡睿杰</span>
-          <span class="brand-mark__sub">HU RUIJIE · 2026</span>
-        </span>
-      </a>
+      <a class="brand-mark" href="index.html">胡睿杰</a>
       <nav class="site-nav" aria-label="主导航">
         <a class="site-nav__link" href="index.html">首页</a>
         <a class="site-nav__link" href="about.html">关于</a>
@@ -34,35 +28,32 @@
         <a class="site-nav__link" href="contact.html" aria-current="page">联系</a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-cmd-open aria-label="站内快速索引">
-          <span>索引</span>
-          <kbd class="icon-btn__kbd">Ctrl K</kbd>
+        <button type="button" class="nav-icon-btn" data-cmd-open aria-label="搜索">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
-        <a class="icon-btn lang-pill" href="en.html" lang="en">EN</a>
-        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
+        <a class="nav-icon-btn" href="en.html" lang="en">EN</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="菜单">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 5.5h13M2.5 12.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer" hidden>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="移动端导航">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="导航菜单">
       <div class="mobile-drawer__head">
-        <span class="brand-mark__name">胡睿杰 · HU RUIJIE</span>
-        <button type="button" class="icon-btn" data-drawer-close>关闭</button>
+        <span style="font-weight:600;">胡睿杰</span>
+        <button type="button" class="nav-icon-btn" data-drawer-close>关闭</button>
       </div>
-      <nav class="mobile-drawer__nav" aria-label="移动端主导航">
-        <a class="mobile-drawer__link" href="index.html"><span>首页</span><span class="mono">00</span></a>
-        <a class="mobile-drawer__link" href="about.html"><span>关于我</span><span class="mono">01</span></a>
-        <a class="mobile-drawer__link" href="experience.html"><span>实习与校园经历</span><span class="mono">02</span></a>
-        <a class="mobile-drawer__link" href="works.html"><span>作品与研究</span><span class="mono">03</span></a>
-        <a class="mobile-drawer__link" href="cv.html"><span>在线简历</span><span class="mono">04</span></a>
-        <a class="mobile-drawer__link" href="life.html"><span>摄影与生活</span><span class="mono">05</span></a>
-        <a class="mobile-drawer__link" href="contact.html" aria-current="page"><span>联系我</span><span class="mono">06</span></a>
-        <a class="mobile-drawer__link" href="en.html" lang="en"><span>English Brief</span><span class="mono">EN</span></a>
+      <nav class="mobile-drawer__nav" aria-label="移动端导航">
+        <a class="mobile-drawer__link" href="index.html">首页</a>
+        <a class="mobile-drawer__link" href="about.html">关于</a>
+        <a class="mobile-drawer__link" href="experience.html">经历</a>
+        <a class="mobile-drawer__link" href="works.html">作品</a>
+        <a class="mobile-drawer__link" href="cv.html">简历</a>
+        <a class="mobile-drawer__link" href="life.html">生活</a>
+        <a class="mobile-drawer__link" href="contact.html" aria-current="page">联系</a>
+        <a class="mobile-drawer__link" href="en.html" lang="en">English</a>
       </nav>
     </div>
   </div>
@@ -70,162 +61,104 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">06 / CONTACT · 联系</span>
-        <h1 class="page-hero__title">聊一件具体的事</h1>
-        <p class="page-hero__lead">
-          数据分析、业务与战略研究、商业 AI 的岗位机会，或者一个想交流的产品想法。不限于工作话题，网球与摄影也同样欢迎。
-        </p>
+        <h1 class="page-hero__title">联系胡睿杰</h1>
+        <p class="page-hero__sub">业务 / 战略 / 商业 / 数据分析岗位机会、产品交流，或网球与摄影。</p>
       </div>
     </section>
 
-    <!-- Direct Channels -->
-    <section class="section" aria-labelledby="reach-email-title">
+    <section class="section section--tight" aria-labelledby="reach-email-title">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">DIRECT CHANNELS · 直达方式</span>
-          <h2 class="section-title" id="reach-email-title">从一封邮件、一通电话或微信开始</h2>
-        </div>
-
+        <h2 class="sr-only" id="reach-email-title">联系方式</h2>
         <div class="grid-3">
-          <article class="card contact-channel">
-            <span class="eyebrow">01 / EMAIL</span>
+          <article class="card">
+            <span class="kicker">邮箱</span>
             <div class="contact-value">921458257@qq.com</div>
-            <p class="card__body">欢迎简单写下来意，附上岗位信息、项目链接或想讨论的问题。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <a class="btn btn--primary btn--sm" href="mailto:921458257@qq.com">写一封邮件 ↗</a>
-              <button type="button" class="btn btn--secondary btn--sm" data-copy-text="921458257@qq.com" data-copy-label="邮箱">复制邮箱</button>
+            <div class="card__foot">
+              <div class="btn-group">
+                <a class="btn btn--primary btn--sm" href="mailto:921458257@qq.com">发邮件</a>
+                <button type="button" class="btn btn--outline btn--sm" data-copy-text="921458257@qq.com" data-copy-label="邮箱">复制</button>
+              </div>
             </div>
           </article>
 
-          <article class="card contact-channel">
-            <span class="eyebrow">02 / PHONE · 电话 / 短信</span>
+          <article class="card">
+            <span class="kicker">电话</span>
             <div class="contact-value">18916647173</div>
-            <p class="card__body">面试沟通或紧急事宜可直接致电或短信联系。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <a class="btn btn--primary btn--sm" href="tel:18916647173">拨打 ↗</a>
-              <button type="button" class="btn btn--secondary btn--sm" data-copy-text="18916647173" data-copy-label="手机号">复制号码</button>
+            <div class="card__foot">
+              <div class="btn-group">
+                <a class="btn btn--primary btn--sm" href="tel:18916647173">拨打</a>
+                <button type="button" class="btn btn--outline btn--sm" data-copy-text="18916647173" data-copy-label="手机号">复制</button>
+              </div>
             </div>
           </article>
 
-          <article class="card contact-channel">
-            <span class="eyebrow">03 / WECHAT · 微信</span>
+          <article class="card">
+            <span class="kicker">微信</span>
             <div class="contact-value">nick921458257</div>
-            <p class="card__body">添加微信时请备注来意（如公司/岗位或交流主题），方便及时对接。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <button type="button" class="btn btn--primary btn--sm" data-copy-text="nick921458257" data-copy-label="微信号">复制微信号</button>
+            <div class="card__foot">
+              <div class="btn-group">
+                <button type="button" class="btn btn--primary btn--sm" data-copy-text="nick921458257" data-copy-label="微信号">复制微信号</button>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Topics -->
-    <section class="section section--bordered surface-subtle" aria-labelledby="reach-topic-title">
+    <section class="section surface-alt" aria-labelledby="reach-resource-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">TOPICS · 可以从这些话题聊起</span>
-          <h2 class="section-title" id="reach-topic-title">交流方向</h2>
+          <h2 class="section-title" id="reach-resource-title">简历与主页</h2>
+          <span class="sr-only" id="reach-topic-title">交流方向</span>
         </div>
-
-        <div class="grid-3">
-          <article class="card">
-            <span class="eyebrow">OPPORTUNITIES</span>
-            <h3 class="card__title">工作与岗位机会</h3>
-            <p class="card__body">业务分析、数据分析、商业分析、战略研究与商业 AI 落地方向。明确的业务场景与具体问题，能让交流更高效。</p>
-            <div class="card__foot"><a href="cv.html">先看在线履历 ↗</a></div>
-          </article>
-
-          <article class="card">
-            <span class="eyebrow">PRODUCTS</span>
-            <h3 class="card__title">产品与工程实现</h3>
-            <p class="card__body">桌面提醒、数据工作台、香港网球天气决策、校园邮件管家，以及将模型从论文做成云端在线服务的过程。</p>
-            <div class="card__foot"><a href="works.html">先看看作品 ↗</a></div>
-          </article>
-
-          <article class="card">
-            <span class="eyebrow">OFF THE CLOCK</span>
-            <h3 class="card__title">网球与摄影</h3>
-            <p class="card__body">约球、聊剪辑、交换拍摄想法，或者分享带着相机压马路时遇见的瞬间。</p>
-            <div class="card__foot"><a href="life.html">翻开生活档案 ↗</a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Take-home Resources -->
-    <section class="section" aria-labelledby="reach-resource-title">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">TAKE A LOOK · 资料带走</span>
-          <h2 class="section-title" id="reach-resource-title">把需要的材料直接带走</h2>
-        </div>
-
         <div class="grid-4">
           <div class="card">
-            <span class="eyebrow">RESUME</span>
-            <h3 style="font-size:var(--text-lg);">PDF 简历下载</h3>
-            <p class="card__body">中文版含四个工具项目与 IS6335 更新；英文版为原有通用版。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <a class="btn btn--primary btn--sm" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">中文 PDF ↓</a>
-              <a class="btn btn--secondary btn--sm" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">English PDF ↓</a>
-            </div>
+            <h3 style="font-size:var(--text-lg);">中文简历 PDF</h3>
+            <p class="text-sm muted">含 4 个工具与 IS6335 更新</p>
+            <div class="card__foot"><a class="btn btn--primary btn--sm" href="assets/resume.pdfx" download="胡睿杰-简历-2026.pdf">下载</a></div>
           </div>
-
           <div class="card">
-            <span class="eyebrow">CODE</span>
-            <h3 style="font-size:var(--text-lg);">开源代码仓库</h3>
-            <p class="card__body">查看四个独立产品仓库、留存数据案例结果与复现脚本。</p>
-            <div style="margin-top:auto;">
-              <a class="btn btn--secondary btn--sm" href="https://github.com/tendernessnick" target="_blank" rel="noopener noreferrer">GitHub / tendernessnick ↗</a>
-            </div>
+            <h3 style="font-size:var(--text-lg);">English CV PDF</h3>
+            <p class="text-sm muted">原通用英文版本</p>
+            <div class="card__foot"><a class="btn btn--outline btn--sm" href="assets/resume-en.pdfx" download="HuRuijie-Resume-2026.pdf">下载</a></div>
           </div>
-
           <div class="card">
-            <span class="eyebrow">RECORD</span>
-            <h3 style="font-size:var(--text-lg);">在线履历与案例</h3>
-            <p class="card__body">五段实习（含在岗）与完整项目脉络。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <a class="btn btn--ghost btn--sm" href="cv.html">在线履历 ↗</a>
-              <a class="btn btn--ghost btn--sm" href="experience.html">实习拆解 ↗</a>
-            </div>
+            <h3 style="font-size:var(--text-lg);">GitHub</h3>
+            <p class="text-sm muted">tendernessnick</p>
+            <div class="card__foot"><a class="cta-link" href="https://github.com/tendernessnick" target="_blank" rel="noopener noreferrer">打开仓库</a></div>
           </div>
-
           <div class="card">
-            <span class="eyebrow">EXPERIMENTS</span>
-            <h3 style="font-size:var(--text-lg);">专题体验入口</h3>
-            <p class="card__body">数据评分深度案例与 SE-CGAN 图像去雾对比。</p>
-            <div class="btn-group" style="margin-top:auto;">
-              <a class="btn btn--ghost btn--sm" href="data-case.html">数据案例 ↗</a>
-              <a class="btn btn--ghost btn--sm" href="dehaze.html">去雾体验 ↗</a>
+            <h3 style="font-size:var(--text-lg);">在线履历与作品</h3>
+            <p class="text-sm muted">简历 · 经历 · 作品 · 去雾</p>
+            <div class="card__foot">
+              <div class="btn-group">
+                <a class="cta-link" href="cv.html">简历</a>
+                <a class="cta-link" href="works.html">作品</a>
+                <a class="cta-link" href="dehaze.html">去雾</a>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <nav class="page-pager" aria-label="页面前后跳转">
+    <nav class="page-pager" aria-label="页面跳转">
       <div class="container page-pager__inner">
-        <a class="pager-card" href="life.html">
-          <span class="pager-card__kicker">← 上一页</span>
-          <span class="pager-card__title">摄影与生活档案</span>
-        </a>
-        <a class="pager-card pager-card--next" href="index.html">
-          <span class="pager-card__kicker">回到起点 →</span>
-          <span class="pager-card__title">胡睿杰主页</span>
-        </a>
+        <a class="pager-link" href="life.html">‹ 生活与摄影</a>
+        <a class="pager-link" href="index.html">首页 ›</a>
       </div>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:0;">
-        <span>© 2026 胡睿杰 HU RUIJIE · 921458257@qq.com</span>
-        <a href="en.html" lang="en">English Overview ↗</a>
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 胡睿杰</span>
+        <a href="en.html" lang="en">English</a>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=20261120"></script>
+  <script type="module" src="js/main.js?v=20261120r2"></script>
 </body>
 </html>

@@ -21,7 +21,7 @@ function initComparator(root) {
     range.value = String(value);
     range.setAttribute("aria-valuenow", String(value));
     if (readout) {
-      readout.textContent = `对比分割线 ${value}%`;
+      readout.textContent = `${value}%`;
     }
   };
 

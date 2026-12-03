@@ -191,15 +191,11 @@ function initCommandPalette() {
     backdrop.innerHTML = `
       <div class="cmd-dialog">
         <div class="cmd-input-row">
-          <span class="mono" aria-hidden="true">/</span>
-          <input type="search" class="cmd-input" id="cmd-search-input" placeholder="搜索项目、实习、简历或案例（如：Data Helper、IS6335、和宏、去雾）…" autocomplete="off" />
-          <button type="button" class="icon-btn" data-cmd-close aria-label="关闭搜索">Esc</button>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input type="search" class="cmd-input" id="cmd-search-input" placeholder="搜索项目、实习、简历…" autocomplete="off" />
+          <button type="button" class="nav-icon-btn" data-cmd-close aria-label="关闭搜索">Esc</button>
         </div>
         <div class="cmd-results" id="cmd-results" role="listbox"></div>
-        <div class="cmd-foot">
-          <span>输入关键词即时筛选</span>
-          <span class="mono">↑ ↓ 选择 · Enter 跳转 · Esc 关闭</span>
-        </div>
       </div>
     `;
     document.body.appendChild(backdrop);
@@ -221,7 +217,7 @@ function initCommandPalette() {
 
     activeIndex = 0;
     if (!matches.length) {
-      list.innerHTML = `<div style="padding:1.25rem;text-align:center;color:var(--ink-muted);font-size:0.875rem;">未找到匹配条目，可尝试搜索“简历”“实习”“Data Helper”或“去雾”。</div>`;
+      list.innerHTML = `<div style="padding:1.25rem;text-align:center;color:var(--ink-tertiary);font-size:0.875rem;">无匹配结果</div>`;
       return;
     }
 

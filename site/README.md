@@ -39,5 +39,5 @@ python -m http.server 8080 -d "F:\AICoding\my_homepage\site"
 
 ## 设计与交付文档
 
-完整设计取舍、数据口径核对、验收报告及新站截图归档于：
-`docs/gemini-independent-redesign-20261120/`
+- 本轮 Apple 风格研究、视觉收敛与验收记录：`docs/gemini-apple-refinement-20261120/`
+- 首轮独立重设计记录：`docs/gemini-independent-redesign-20261120/`

@@ -131,3 +131,11 @@
 - 设计与验证说明及截图归档于 `docs/gemini-independent-redesign-20261120/`。本轮仅完成本地安装与验收，未执行 git commit、push 或云端部署。
 
 - **2026-11-20 [GitHub 同步 · Gemini 独立重设计]** 用户在确认旧版 v51 备份后授权同步当前新版。旧版固定回退标签 `frontend-v51-backup-before-gemini-20261120` 已推送并核对指向 `fe6b8b9af7ac79c83d06f7617cbb00272d526c5d`，另有已校验完整历史 bundle。当前新版以独立提交保存，按现有主线流程快进 `master` 并同步本次设计分支 `codex/gemini-independent-redesign-20261120`，新增版本标签 `frontend-gemini-independent-20261120`。提交范围仅为 `site/`、`docs/gemini-independent-redesign-20261120/`、本日志与 `项目结构.txt`；原有未跟踪 `.zcodeignore`、`aktools_log.log`、`my_homeage_qrcode.png` 及被忽略原始材料继续保留在本地。同步前核对 92 个生成文件与安装文件哈希完全一致，5 个 JS 语法、11 页静态资源/历史锚点/重复 ID 检查与 67 项内容素材哈希校验通过；此前 Gemini 的 44 组视口及交互复测报告随文档归档。本轮只做 GitHub 同步，不操作 CloudBase 控制台。最终提交和远端指向以 Git 历史及本轮交付回复为准。
+
+## 2026-11-20｜Apple 风格联网研究与全站极简收敛
+
+- 联网查阅 Apple 官方 HIG（Typography / Layout / Accessibility / Fonts）并实测 `apple.com/iphone/`、`apple.com/mac/`、`apple.com.cn/iphone/` 的桌面与移动计算样式，在干净目录完成全站 11 页视觉与文案收敛并更新至 `site/`。
+- 采用合法系统无衬线字体栈、纯白/浅雾灰/纯黑对比表面、极简磨砂顶栏与无解释性文案表达；在保留全部真实事实、口径边界与兼容锚点前提下，精简冗余导语与界面说明。
+- 原 `site/assets/` 67 份素材及 `CNAME`、`.surgeignore` 原字节保持不变；研究记录、设计取舍、验证报告与截图归档于 `docs/gemini-apple-refinement-20261120/`。未执行 git commit、push 或云端部署。
+
+- **2026-12-03 [前端会话 · 本地提交与单分支整理]** 按用户要求切回 `master` 并完成上述「Apple 风格极简收敛」改动的本地提交（范围：`site/`、`docs/gemini-apple-refinement-20261120/`、`AGENTS.md`、`项目结构.txt`；原有未跟踪 `.zcodeignore`、`aktools_log.log`、`my_homeage_qrcode.png` 继续排除）；随后删除本地 3 个阶段性分支（`codex/apple-inspired-refinement-20261120`、`codex/gemini-independent-redesign-20261120`、`codex/homepage-evolution-20261114`），本地收敛为 `master` 单分支，全部既有历史 Tag 原样保留。本轮仅做本地提交与分支整理，未执行 `git push`、远端分支删除或 CloudBase 部署。

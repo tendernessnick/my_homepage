@@ -48,14 +48,14 @@ document.addEventListener("DOMContentLoaded", () => {
           <td class="num">20.00</td>
         </tr>
       `;
-      verdict.textContent = "完整字段状态（2 行 · 0 条完全重复行）：商品码与商品说明不同，引擎识别为两条不同记录。";
+      verdict.textContent = "完整 6 列：2 行 · 0 条完全重复行（商品码不同）。";
     } else {
       tableHead.innerHTML = `
         <tr>
-          <th>订单 (InvoiceNo)</th>
-          <th class="num">数量 (Quantity)</th>
-          <th class="num">单价 (Price)</th>
-          <th class="num">派生金额 (Amount)</th>
+          <th>订单</th>
+          <th class="num">数量</th>
+          <th class="num">单价</th>
+          <th class="num">金额</th>
         </tr>
       `;
       tableBody.innerHTML = `
@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <td class="num">20.00</td>
         </tr>
       `;
-      verdict.textContent = "移除商品字段后（仍保留 2 行 · 引擎判为 1 条完全重复行）：未删除行，但当前全部输出列完全一致。";
+      verdict.textContent = "移除商品字段后（4 列）：仍为 2 行 · 引擎判为 1 条完全重复行。";
     }
   };
 

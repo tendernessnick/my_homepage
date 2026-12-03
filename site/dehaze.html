@@ -3,27 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SE-CGAN 单幅图像去雾实验 · 胡睿杰 HU RUIJIE</title>
-  <meta name="description" content="胡睿杰本科毕业设计 SE-CGAN 单幅图像去雾：预生成真实雾图/去雾拖动对比、模型架构、离线评测与独立在线推理服务契约说明。" />
+  <title>SE-CGAN 单幅图像去雾 · 胡睿杰 HU RUIJIE</title>
+  <meta name="description" content="SE-CGAN 单幅图像去雾毕业设计：真实雾图与去雾对比、离线评测与独立在线推理服务契约。" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="css/tokens.css?v=20261120" />
-  <link rel="stylesheet" href="css/base.css?v=20261120" />
-  <link rel="stylesheet" href="css/layout.css?v=20261120" />
-  <link rel="stylesheet" href="css/components.css?v=20261120" />
-  <link rel="stylesheet" href="css/pages.css?v=20261120" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/base.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/layout.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/components.css?v=20261120r2" />
+  <link rel="stylesheet" href="css/pages.css?v=20261120r2" />
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文内容</a>
+  <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand-mark" href="index.html">
-        <span class="brand-mark__monogram" aria-hidden="true">HR</span>
-        <span class="brand-mark__text">
-          <span class="brand-mark__name">胡睿杰</span>
-          <span class="brand-mark__sub">HU RUIJIE · 2026</span>
-        </span>
-      </a>
+      <a class="brand-mark" href="index.html">胡睿杰</a>
       <nav class="site-nav" aria-label="主导航">
         <a class="site-nav__link" href="index.html">首页</a>
         <a class="site-nav__link" href="about.html">关于</a>
@@ -34,33 +28,29 @@
         <a class="site-nav__link" href="contact.html">联系</a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-cmd-open aria-label="站内快速索引">
-          <span>索引</span>
-          <kbd class="icon-btn__kbd">Ctrl K</kbd>
+        <button type="button" class="nav-icon-btn" data-cmd-open aria-label="搜索">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
-        <a class="icon-btn lang-pill" href="en.html" lang="en">EN</a>
-        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
+        <a class="nav-icon-btn" href="en.html" lang="en">EN</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="菜单">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 5.5h13M2.5 12.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer" hidden>
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="移动端导航">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="导航菜单">
       <div class="mobile-drawer__head">
-        <span class="brand-mark__name">胡睿杰 · HU RUIJIE</span>
-        <button type="button" class="icon-btn" data-drawer-close>关闭</button>
+        <span style="font-weight:600;">胡睿杰</span>
+        <button type="button" class="nav-icon-btn" data-drawer-close>关闭</button>
       </div>
-      <nav class="mobile-drawer__nav" aria-label="移动端主导航">
-        <a class="mobile-drawer__link" href="index.html"><span>首页</span><span class="mono">00</span></a>
-        <a class="mobile-drawer__link" href="works.html"><span>作品目录</span><span class="mono">03</span></a>
-        <a class="mobile-drawer__link" href="dehaze.html" aria-current="page"><span>SE-CGAN 去雾</span><span class="mono">LAB</span></a>
-        <a class="mobile-drawer__link" href="data-case.html"><span>数据判断案例</span><span class="mono">CASE</span></a>
-        <a class="mobile-drawer__link" href="cv.html"><span>在线简历</span><span class="mono">04</span></a>
-        <a class="mobile-drawer__link" href="contact.html"><span>联系我</span><span class="mono">06</span></a>
+      <nav class="mobile-drawer__nav" aria-label="移动端导航">
+        <a class="mobile-drawer__link" href="index.html">首页</a>
+        <a class="mobile-drawer__link" href="works.html">作品</a>
+        <a class="mobile-drawer__link" href="dehaze.html" aria-current="page">去雾实验</a>
+        <a class="mobile-drawer__link" href="data-case.html">数据案例</a>
+        <a class="mobile-drawer__link" href="cv.html">简历</a>
       </nav>
     </div>
   </div>
@@ -68,220 +58,134 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">EXPERIMENT / DEHAZE · 本科毕业设计</span>
+        <span class="kicker">本科毕业设计 · 独立在线服务</span>
         <h1 class="page-hero__title" id="dehaze-title">SE-CGAN 单幅图像去雾</h1>
-        <p class="page-hero__lead">
-          一次从模型训练走向独立在线推理服务的完整工程练习。先在下方拖动对比预生成的真实模型样例，再前往独立演示服务上传图片体验。
-        </p>
         <div class="btn-group" style="margin-top:1.35rem;">
-          <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="打开独立在线演示 ↗" data-pending-label="在线演示暂未开放" data-link-class="btn btn--primary">
-            <a class="btn btn--primary" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">打开独立在线演示 ↗</a>
+          <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="打开独立在线演示" data-pending-label="在线演示暂未开放" data-link-class="btn btn--primary">
+            <a class="btn btn--primary" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">打开独立在线演示</a>
           </span>
-          <a class="btn btn--secondary" href="#method">看看实现思路 ↓</a>
-          <a class="btn btn--ghost" href="#try">服务规格与 API 契约 ↓</a>
+          <a class="cta-link" href="#method">模型结构</a>
+          <a class="cta-link" href="#try">API 契约</a>
         </div>
       </div>
     </section>
 
-    <!-- Optical Comparator Stage -->
     <section class="section surface-dark" id="result" aria-labelledby="compare-heading">
       <div class="container">
-        <div class="split-asymmetric">
+        <div class="split-2">
           <div id="dehaze-compare" data-compare-root>
             <div class="compare-stage" data-compare-stage>
-              <img class="compare-stage__img" src="assets/dehaze/clear-512.webp" alt="同一张林间道路图像经 SE-CGAN 处理后的结果" width="512" height="512" loading="eager" />
-              <img class="compare-stage__img compare-stage__before" src="assets/dehaze/hazy-960.webp" alt="有雾的林间道路与色卡，作为去雾模型输入" width="960" height="960" loading="eager" />
+              <img class="compare-stage__img" src="assets/dehaze/clear-512.webp" alt="SE-CGAN 去雾结果" width="512" height="512" loading="eager" />
+              <img class="compare-stage__img compare-stage__before" src="assets/dehaze/hazy-960.webp" alt="有雾原图输入" width="960" height="960" loading="eager" />
               <div class="compare-stage__divider" aria-hidden="true"></div>
               <div class="compare-stage__knob" aria-hidden="true">↔</div>
               <span class="compare-stage__tag compare-stage__tag--left">原始雾图</span>
-              <span class="compare-stage__tag compare-stage__tag--right">SE-CGAN 去雾结果</span>
+              <span class="compare-stage__tag compare-stage__tag--right">去雾结果</span>
             </div>
             <div class="compare-controls">
-              <label for="dehaze-range" class="sr-only">拖动或使用方向键控制对比位置</label>
-              <input id="dehaze-range" class="compare-range" type="range" min="0" max="100" value="50" data-compare-range aria-label="去雾对比分割百分比" />
+              <label for="dehaze-range" class="sr-only">去雾前后对比百分比</label>
+              <input id="dehaze-range" class="compare-range" type="range" min="0" max="100" value="50" data-compare-range aria-label="去雾对比位置" />
               <div class="compare-readout">
-                <span data-compare-readout>对比分割线 50%</span>
-                <span>0–100% · 支持键盘 ← → 与触屏水平拖动</span>
+                <span data-compare-readout>50%</span>
+                <span>预生成单张样本</span>
               </div>
             </div>
           </div>
 
           <div>
-            <span class="eyebrow">01 / PREGENERATED SAMPLE</span>
-            <h2 class="section-title" id="compare-heading" style="margin-top:0.5rem;">先把真实样例看清楚</h2>
-            <p class="section-lead" style="margin-top:0.85rem;">
-              网页采用压缩预览以加快加载；你也可以直接查看未压缩原始输入与模型输出文件。
-            </p>
-            <div class="btn-group" style="margin-top:1.1rem;">
-              <a class="btn btn--secondary btn--sm" href="assets/sample_hazy.jpg" target="_blank" rel="noopener noreferrer">查看原始雾图 ↗</a>
-              <a class="btn btn--secondary btn--sm" href="assets/sample_dehazed.png" target="_blank" rel="noopener noreferrer">查看原始去雾结果 ↗</a>
+            <h2 class="section-title" id="compare-heading">样本与规格</h2>
+            <div class="stat-strip" style="margin-top:1.25rem;">
+              <div><span class="stat-item__num">28.05 dB</span><span class="stat-item__label">SOTS 离线 PSNR</span></div>
+              <div><span class="stat-item__num">0.9707</span><span class="stat-item__label">SOTS 离线 SSIM</span></div>
+              <div><span class="stat-item__num">≤ 128KB</span><span class="stat-item__label">在线上传（PNG / JPG）</span></div>
+              <div><span class="stat-item__num">256px</span><span class="stat-item__label">服务端等比最长边</span></div>
             </div>
-
-            <div class="ledger" style="margin-top:1.5rem;">
-              <div class="ledger__cell">
-                <span class="ledger__label">SOTS 离线 PSNR</span>
-                <span class="ledger__value">28.05</span>
-                <span class="ledger__note">离线测试集评测</span>
-              </div>
-              <div class="ledger__cell">
-                <span class="ledger__label">SOTS 离线 SSIM</span>
-                <span class="ledger__value">0.9707</span>
-                <span class="ledger__note">离线测试集评测</span>
-              </div>
-              <div class="ledger__cell">
-                <span class="ledger__label">在线上传上限</span>
-                <span class="ledger__value">128KB</span>
-                <span class="ledger__note">PNG / JPG 格式</span>
-              </div>
-              <div class="ledger__cell">
-                <span class="ledger__label">在线推理尺寸</span>
-                <span class="ledger__value">256px</span>
-                <span class="ledger__note">服务端按最长边等比缩放</span>
-              </div>
-            </div>
-
-            <p style="margin-top:1.1rem;font-size:var(--text-xs);color:var(--ink-on-dark-muted);">
-              口径边界：上方对比展示的是这一张样例图片的模型输出；离线指标来自 SOTS 测试集实验记录，不代表每一张真实场景图片都会获得同等程度的改善，离线评测与在线推理规格分开交代。
+            <p class="note-line" style="margin-top:1rem;">
+              对比仅为单张样本输出，离线评测与在线推理规格分开计量。
             </p>
+            <div class="btn-group" style="margin-top:1.15rem;">
+              <a class="cta-link" href="assets/sample_hazy.jpg" target="_blank" rel="noopener noreferrer">原始雾图</a>
+              <a class="cta-link" href="assets/sample_dehazed.png" target="_blank" rel="noopener noreferrer">原始去雾结果</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Method -->
     <section class="section" id="method" aria-labelledby="method-title">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">METHOD · 从图像问题到模型实现</span>
-          <h2 class="section-title" id="method-title">模型结构与训练评测</h2>
-        </div>
-
+        <div class="section-head"><h2 class="section-title" id="method-title">模型与评测</h2></div>
         <div class="grid-3">
           <article class="card">
-            <span class="eyebrow">01 / PROBLEM</span>
-            <h3 class="card__title">图像去雾目标</h3>
-            <p class="card__body">雾霾会显著降低图像的对比度与色彩保真度，并影响下游视觉算法输入质量。目标是从单幅有雾图像重建更清晰、细节更自然的无雾图像。</p>
+            <h3 class="card__title">网络结构</h3>
+            <p class="card__body">Tiramisu 密集连接 U-Net 生成器 + 70×70 PatchGAN 判别器。</p>
           </article>
           <article class="card">
-            <span class="eyebrow">02 / MODEL</span>
-            <h3 class="card__title">SE-CGAN 网络设计</h3>
-            <p class="card__body">采用 Tiramisu 密集连接 U-Net 生成器重建图像，配合 70×70 PatchGAN 判别器约束局部纹理，使用 L1 重建损失、VGG 感知损失与对抗损失加权联合训练。</p>
+            <h3 class="card__title">联合损失</h3>
+            <p class="card__body">L1 重建损失 + VGG 感知损失 + 对抗损失加权联合训练。</p>
           </article>
           <article class="card">
-            <span class="eyebrow">03 / EVALUATION</span>
-            <h3 class="card__title">数据集与一致性校验</h3>
-            <p class="card__body">基于 RESIDE 合成雾图与 O-HAZE 真实雾图训练评测，记录 SOTS 离线指标 PSNR 28.05 / SSIM 0.9707，并校验导出推理权重与训练工程的一致性。</p>
+            <h3 class="card__title">训练与校验</h3>
+            <p class="card__body">RESIDE 合成雾图与 O-HAZE 真实雾图训练；SOTS 离线 PSNR 28.05 dB / SSIM 0.9707；导出权重逐像素一致性校验。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Engineering Delivery -->
-    <section class="section section--bordered surface-subtle" id="delivery" aria-labelledby="delivery-title">
+    <section class="section surface-alt" id="delivery" aria-labelledby="delivery-title">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">DELIVERY · 让研究结果可以被打开</span>
-          <h2 class="section-title" id="delivery-title">从 PyQt6 桌面端到 CloudBase 独立演示服务</h2>
-        </div>
-
+        <div class="section-head"><h2 class="section-title" id="delivery-title">服务化链路</h2></div>
         <div class="grid-4">
-          <article class="card">
-            <span class="eyebrow">01 / DESKTOP</span>
-            <h3 style="font-size:var(--text-lg);">PyQt6 桌面演示</h3>
-            <p class="card__body">最初用于本地加载模型权重，直观对比处理前后效果。</p>
-          </article>
-          <article class="card">
-            <span class="eyebrow">02 / SERVICE</span>
-            <h3 style="font-size:var(--text-lg);">FastAPI 推理接口</h3>
-            <p class="card__body">将权重、推理与前端展示解耦，按固定契约对外提供 HTTP 服务。</p>
-          </article>
-          <article class="card">
-            <span class="eyebrow">03 / CONTAINER</span>
-            <h3 style="font-size:var(--text-lg);">Docker 容器化</h3>
-            <p class="card__body">固化 Python 与模型运行依赖，确保迁移与启动行为一致。</p>
-          </article>
-          <article class="card">
-            <span class="eyebrow">04 / ONLINE</span>
-            <h3 style="font-size:var(--text-lg);">CloudBase 云托管</h3>
-            <p class="card__body">由独立演示页承载上传与 CPU 在线推理，主页保持纯静态零后端依赖。</p>
-          </article>
+          <article class="card"><h3 style="font-size:var(--text-lg);">01 PyQt6 桌面端</h3><p class="text-sm muted">本地加载权重验证。</p></article>
+          <article class="card"><h3 style="font-size:var(--text-lg);">02 FastAPI 服务</h3><p class="text-sm muted">权重与前端展示解耦。</p></article>
+          <article class="card"><h3 style="font-size:var(--text-lg);">03 Docker 容器化</h3><p class="text-sm muted">固定依赖环境。</p></article>
+          <article class="card"><h3 style="font-size:var(--text-lg);">04 CloudBase 托管</h3><p class="text-sm muted">独立演示页承载 CPU 推理。</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Service Contract & Try Online -->
     <section class="section" id="try" aria-labelledby="demo-title">
       <div class="container">
-        <div class="card">
-          <span class="eyebrow">OPEN THE DEMO · 独立在线演示与接口契约</span>
-          <h2 class="section-title" id="demo-title">前往独立演示服务体验你自己的图片</h2>
-          <p class="card__body">
-            本个人主页保持纯静态架构，不自行接管文件上传或推理；点击下方按钮将在新标签页进入独立去雾演示服务，可拖拽上传、选择示例、滑动对比并下载结果。首次访问如遇容器冷启动，请稍候片刻。
-          </p>
+        <div class="section-head">
+          <h2 class="section-title" id="demo-title">接口契约</h2>
+          <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="打开独立演示页" data-pending-label="暂未开放" data-link-class="btn btn--primary">
+            <a class="btn btn--primary" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">打开独立演示页</a>
+          </span>
+        </div>
 
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>接口 / 规格项</th>
-                  <th>契约说明</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="mono">GET /health</td>
-                  <td>返回推理服务健康状态与运行设备信息（如 CPU）。</td>
-                </tr>
-                <tr>
-                  <td class="mono">POST /dehaze</td>
-                  <td>接收 <code>multipart/form-data</code> 字段 <code>image</code>（PNG / JPG，大小 ≤ 128KB）；服务端按最长边 256px 等比缩放推理，返回去雾后的 PNG 图像与 <code>X-Processing-Time</code> 耗时响应头。图片仅临时用于当次推理，不落盘留存。</td>
-                </tr>
-                <tr>
-                  <td class="mono">错误状态码</td>
-                  <td>异常返回 <code>413</code>（文件超限）/ <code>400</code>（请求异常）/ <code>415</code>（格式不支持）/ <code>500</code>（推理失败）并附中文 <code>detail</code> 字段说明。</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="btn-group" style="margin-top:0.5rem;">
-            <span data-service-slot="DEHAZE_DEMO_URL" data-active-label="在新标签打开独立演示页 ↗" data-pending-label="在线演示暂未开放，可查看上方预生成样例" data-link-class="btn btn--primary">
-              <a class="btn btn--primary" href="https://dehaze-demo2-312215-10-1477032709.sh.run.tcloudbase.com" target="_blank" rel="noopener noreferrer">在新标签打开独立演示页 ↗</a>
-            </span>
-            <a class="btn btn--secondary" href="experience.html#dehaze-case">查看工程化案例记录</a>
-          </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>接口 / 项</th><th>规格</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">GET /health</td><td>返回服务健康状态与运行设备。</td></tr>
+              <tr><td class="mono">POST /dehaze</td><td><code>multipart/form-data</code> 字段 <code>image</code>（PNG / JPG ≤ 128KB）；服务端按最长边 256px 等比缩放推理，返回 PNG 与 <code>X-Processing-Time</code> 响应头；图片临时使用不留存。</td></tr>
+              <tr><td class="mono">异常状态码</td><td><code>413</code> / <code>400</code> / <code>415</code> / <code>500</code> 附中文 <code>detail</code> 说明；首次访问可能有冷启动耗时。</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <nav class="page-pager" aria-label="页面前后跳转">
+    <nav class="page-pager" aria-label="页面跳转">
       <div class="container page-pager__inner">
-        <a class="pager-card" href="works.html">
-          <span class="pager-card__kicker">← 返回目录</span>
-          <span class="pager-card__title">作品与研究目录</span>
-        </a>
-        <a class="pager-card pager-card--next" href="data-case.html">
-          <span class="pager-card__kicker">另一种观察 →</span>
-          <span class="pager-card__title">Data Helper 数据判断案例</span>
-        </a>
+        <a class="pager-link" href="works.html">‹ 作品</a>
+        <a class="pager-link" href="data-case.html">Data Helper 案例 ›</a>
       </div>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:0;">
-        <span>© 2026 胡睿杰 HU RUIJIE</span>
-        <div class="btn-group">
-          <a href="works.html">全部作品</a>
-          <a href="cv.html">在线简历</a>
-          <a href="contact.html">联系我</a>
-        </div>
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 胡睿杰</span>
+        <nav class="footer-nav"><a href="works.html">作品</a><a href="cv.html">简历</a><a href="contact.html">联系</a></nav>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=20261120"></script>
-  <script type="module" src="js/compare.js?v=20261120"></script>
+  <script type="module" src="js/main.js?v=20261120r2"></script>
+  <script type="module" src="js/compare.js?v=20261120r2"></script>
 </body>
 </html>

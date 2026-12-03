@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-20T14:06:40.914Z",
+  "routesChecked": 11,
+  "viewportsChecked": [
+    "desktop-1440",
+    "tablet-768",
+    "mobile-390",
+    "narrow-320"
+  ],
+  "layoutIssues": [],
+  "consoleErrors": [],
+  "brokenImages": [],
+  "local404s": [],
+  "interactiveChecks": {
+    "homeLensSwitcher": true,
+    "commandPalette": true,
+    "worksFilter": true,
+    "dehazeComparator": true,
+    "dataCaseProjectionSim": true,
+    "lifeLightbox": true,
+    "contactCopyFeedback": true
+  },
+  "noJsChecks": {
+    "index.html": {
+      "readable": true,
+      "textLen": 2270
+    },
+    "cv.html": {
+      "readable": true,
+      "textLen": 3333
+    },
+    "data-case.html": {
+      "readable": true,
+      "textLen": 1688
+    },
+    "dehaze.html": {
+      "readable": true,
+      "textLen": 776
+    },
+    "en.html": {
+      "readable": true,
+      "textLen": 3962
+    }
+  },
+  "tableauConfigCheck": {
+    "emptyPendingOnWorks": true,
+    "populatedActivatesCnAndEn": true
+  }
+}

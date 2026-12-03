@@ -1,0 +1,885 @@
+{
+  "fetchedAt": "2026-11-20T13:49:54.510Z",
+  "hig": {
+    "typography": {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "status": "ok",
+      "title": "Typography | Apple Developer Documentation",
+      "h1": "Typography",
+      "headings": [
+        "Human Interface Guidelines",
+        "Ensuring legibility",
+        "Conveying hierarchy",
+        "Using system fonts",
+        "Using custom fonts",
+        "Supporting Dynamic Type",
+        "Platform considerations",
+        "iOS, iPadOS",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS",
+        "Specifications",
+        "iOS, iPadOS Dynamic Type sizes",
+        "iOS, iPadOS larger accessibility type sizes",
+        "macOS built-in text styles",
+        "tvOS built-in text styles",
+        "watchOS Dynamic Type sizes",
+        "watchOS larger accessibility type sizes",
+        "Tracking values"
+      ],
+      "textLength": 3500,
+      "excerpt": "Typography\nYour typographic choices can help you display legible text, convey an information hierarchy, communicate important content, and express your brand or style.\n\nEnsuring legibility\n\nUse font sizes that most people can read easily. People need to be able to read your content at various viewing distances and under a variety of conditions. Follow the recommended default and minimum text sizes for each platform — for both custom and system fonts — to ensure your text is legible on all devices. Keep in mind that font weight can also impact how easy text is to read. If you use a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility.\n\nPlatform\n\n\t\n\nDefault size\n\n\t\n\nMinimum size\n\niOS, iPadOS\n\n\t\n\n17 pt\n\n\t\n\n11 pt\n\nmacOS\n\n\t\n\n13 pt\n\n\t\n\n10 pt\n\ntvOS\n\n\t\n\n29 pt\n\n\t\n\n23 pt\n\nvisionOS\n\n\t\n\n17 pt\n\n\t\n\n12 pt\n\nwatchOS\n\n\t\n\n16 pt\n\n\t\n\n12 pt\n\nTest legibility in different contexts. For example, you need to test game text for legibility on each platform on which your game runs. If testing shows that some of your text is difficult to read, consider using a larger type size, increasing contrast by modifying the text or background colors, or using typefaces designed for optimized legibility, like the system fonts.\n\nTesting a game on a new platform can show where text is hard to read.\n\nIncreasing text size and adding visible background shapes can help make text easier to read.\n\nIn general, avoid light font weights. For example, if you’re using system-provided fonts, prefer Regular, Medium, Semibold, or Bold font weights, and avoid Ultralight, Thin, and Light font weights, which can be difficult to see, especially when text is small.\n\nConveying hierarchy\n\nAdjust font weight, size, and color as needed to emphasize important information and help people visualize hierarchy. Be sure to maintain the relative hierarchy and visual distinction of text elements when people adjust text sizes.\n\nMinimize the number of typefaces you use, even in a highly customized interface. Mixing too many different typefaces can obscure your information hierarchy and hinder readability, in addition to making an interface feel internally inconsistent or poorly designed.\n\nPrioritize important content when responding to text-size changes. Not all content is equally important. When someone chooses a larger text size, they typically want to make the content they care about easier to read; they don’t always want to increase the size of every word on the screen. For example, when people increase text size to read the content in a tabbed window, they don’t expect the tab titles to increase in size. Similarly, in a game, people are often more interested in a character’s dialog than in transient hit-damage values.\n\nUsing system fonts\n\nApple provides two typeface families that support an extensive range of weights, sizes, styles, and languages.\n\nSan Francisco (SF) is a sans serif typeface family that includes the SF Pro, SF Compact, SF Arabic, SF Armenian, SF Georgian, SF Hebrew, and SF Mono variants.\n\nThe system also offers SF Pro, SF Compact, SF Arabic, SF Armenian, SF Georgian, and SF Hebrew in rounded variants you can use to coordinate text with the appearance of soft or rounded UI elements, or to provide an alternative typographic voice.\n\nNew York (NY) is a serif typeface family designed to work well by itself and alongside the SF fonts.\n\nYou can download the San Francisco and New York fonts here.\n\nThe system provides the SF and NY fonts in the variable f"
+    },
+    "layout": {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+      "status": "ok",
+      "title": "Layout | Apple Developer Documentation",
+      "h1": "Layout",
+      "headings": [
+        "Human Interface Guidelines",
+        "Visual hierarchy",
+        "Adaptability",
+        "Size classes",
+        "Guides and safe areas",
+        "Platform considerations",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS",
+        "Resources",
+        "Change log",
+        "Platforms",
+        "Tools",
+        "Topics & Technologies",
+        "Resources",
+        "Support",
+        "Account",
+        "Programs",
+        "Events"
+      ],
+      "textLength": 3500,
+      "excerpt": "September 9, 2026\n\nUpdated guidance to reflect current best practices.\nLayout\nA consistent layout that adapts across display sizes, orientations, and multitasking configurations helps people understand and enjoy your app or game on all their devices.\n\nYour layout provides the structure for people to understand your content from the moment they open your app. Familiar relationships between controls and content let people use and discover features right away, and make your design feel at home on every platform.\n\nApple provides templates and layout guides that can help you integrate Apple technologies and design your apps and games to run on all Apple platforms. See Apple Design Resources.\n\nVisual hierarchy\n\nOrder content by relative importance. People often start by viewing content in reading order — that is, from top to bottom and from the leading to trailing side — so place the most important items near the top and leading side of the window or display. To support right-to-left languages, prefer standard system components that can automatically adapt UI elements to better reflect each language’s natural reading order. For guidance, see Right to left.\n\nAlign elements to make them easier to scan, and use indentation to convey hierarchy. Alignment makes an app look neat and organized, and can help people track content while scrolling or moving their eyes. People assume that aligned items are related to each other, and conversely, they perceive indented items as subordinate to the item they follow. Because of this, using alignment and indentation deliberately can help people understand your information hierarchy.\n\nGroup related items to clearly express related information or functions. For example, you might use negative space, container shapes, or separator lines to show which elements are related and which are unrelated.\n\nUse progressive disclosure to make layouts cleaner and easier to interact with. An interface with too much content and too many choices makes it harder to find information quickly, and harder to understand the choices that are available. Use disclosure triangles, menus, or nested views to reduce how much content to initially display; or use scrollable sections to showcase additional content, which is particularly useful for media-focused apps like those for video, music, or books.\n\nDifferentiate controls from content. Take advantage of the Liquid Glass material on all platforms that support it to provide a distinct appearance for your controls. Instead of applying a solid or semi-opaque background color beneath controls, use a scroll edge effect to visually elevate controls above content. For guidance, see Scroll views. For full-screen background content, be sure to extend it underneath sidebars, toolbars, and tab bars to fit the entire screen or window.\n\nIf scaling a background image to the full window edge results in components like sidebars or inspectors covering important parts of the image, you can use a background extension effect to flip and blur the image, mirroring it beneath adjacent components and providing the appearance that the background image extends beneath them. For developer guidance, see backgroundExtensionEffect() and UIBackgroundExtensionView.\n\nAdaptability\n\nApps and games need to adapt to different display sizes, orientation changes, window sizes, and multitasking states. In iOS, iPadOS, tvOS, and visionOS, the system defines characteristics of the device environment that can affect the way your ap"
+    },
+    "accessibility": {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "status": "ok",
+      "title": "Accessibility | Apple Developer Documentation",
+      "h1": "Accessibility",
+      "headings": [
+        "Human Interface Guidelines",
+        "Vision",
+        "Hearing",
+        "Mobility",
+        "Speech",
+        "Cognitive",
+        "Platform considerations",
+        "visionOS",
+        "Resources",
+        "Change log",
+        "Platforms",
+        "Tools",
+        "Topics & Technologies",
+        "Resources",
+        "Support",
+        "Account",
+        "Programs",
+        "Events"
+      ],
+      "textLength": 3500,
+      "excerpt": "Accessibility\nAccessible user interfaces empower everyone to have a great experience with your app or game.\n\nWhen you design for accessibility, you reach a larger audience and create a more inclusive experience. An accessible interface allows people to experience your app or game regardless of their capabilities or how they use their devices. Accessibility makes information and interactions available to everyone. An accessible interface is:\n\nIntuitive. Your interface uses familiar and consistent interactions that make tasks straightforward to perform.\n\nPerceivable. Your interface doesn’t rely on any single method to convey information. People can access and interact with your content, whether they use sight, hearing, speech, or touch.\n\nAdaptable. Your interface adapts to how people want to use their device, whether by supporting system accessibility features or letting people personalize settings.\n\nAs you design your app, audit the accessibility of your interface. Use Accessibility Inspector to highlight accessibility issues with your interface and to understand how your app represents itself to people using system accessibility features. You can also communicate how accessible your app is on the App Store using Accessibility Nutrition Labels. To learn more about how to evaluate and indicate accessibility feature support, see Accessibility Nutrition Labels in App Store Connect help.\n\nVision\n\nThe people who use your interface may be blind, color blind, or have low vision or light sensitivity. They may also be in situations where lighting conditions and screen brightness affect their ability to interact with your interface.\n\nSupport larger text sizes. Make sure people can adjust the size of your text or icons to make them more legible, visible, and comfortable to read. Ideally, give people the option to enlarge text by at least 200 percent (or 140 percent in watchOS apps). Your interface can support font size enlargement either through custom UI, or by adopting Dynamic Type. Dynamic Type is a systemwide setting that lets people adjust the size of text for comfort and legibility. For more guidance, see Supporting Dynamic Type.\n\nUse recommended defaults for custom type sizes. Each platform has different default and minimum sizes for system-defined type styles to promote readability. If you’re using custom type styles, follow the recommended defaults.\n\nPlatform\n\n\t\n\nDefault size\n\n\t\n\nMinimum size\n\niOS, iPadOS\n\n\t\n\n17 pt\n\n\t\n\n11 pt\n\nmacOS\n\n\t\n\n13 pt\n\n\t\n\n10 pt\n\ntvOS\n\n\t\n\n29 pt\n\n\t\n\n23 pt\n\nvisionOS\n\n\t\n\n17 pt\n\n\t\n\n12 pt\n\nwatchOS\n\n\t\n\n16 pt\n\n\t\n\n12 pt\n\nBear in mind that font weight can also impact how easy text is to read. If you’re using a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility. For more guidance, see Typography.\n\nThicker weights are easier to read for smaller font sizes.\n\nConsider increasing the font size when using a thin weight.\n\nStrive to meet color contrast minimum standards. To ensure all information in your app is legible, it’s important that there’s enough contrast between foreground text and icons and background colors. Two popular standards of measure for color contrast are the Web Content Accessibility Guidelines (WCAG) and the Accessible Perceptual Contrast Algorithm (APCA). Use standard contrast calculators to ensure your UI meets acceptable levels. Accessibility Inspector uses the following values from WCAG Level AA as guidance in determining whether your app’s colors have an acceptab"
+    },
+    "fonts": {
+      "url": "https://developer.apple.com/fonts/",
+      "status": "ok",
+      "title": "Fonts - Apple Developer",
+      "h1": "Fonts for Apple platforms",
+      "headings": [
+        "Fonts",
+        "San Francisco",
+        "SF script extensions",
+        "Human Interface Guidelines",
+        "Videos",
+        "Frameworks and tools",
+        "SwiftUI",
+        "UIKit",
+        "AppKit",
+        "Core Text",
+        "SF Symbols",
+        "Apple Font Tool Suite",
+        "TrueType and AAT",
+        "Developer Footer",
+        "Platforms",
+        "Tools",
+        "Technologies",
+        "Resources",
+        "Support",
+        "Account"
+      ],
+      "textLength": 3500,
+      "excerpt": "Fonts for Apple platforms\n\nGet the typefaces you need to design interfaces for your apps on Apple platforms. These typefaces are designed to optimally display text at a variety of sizes and in a wide range of languages across multiple interfaces.\n\nSan Francisco\n\nSan Francisco is an Apple designed typeface that provides a consistent, legible, and friendly typographic voice. Across all Apple products, the size-specific outlines and dynamic tracking ensure optimal legibility at every point size and screen resolution. Numbers have proportional widths by default, so they feel harmonious and naturally spaced within the time and data-centric interfaces people use every day.\n\nNine weights, including italics — and features like small caps, fractions, inferior and superior numerals, indices, arrows, and more — offer breadth and depth for precision typesetting. San Francisco also adapts intelligently to different contexts. When indicating time, for example, the colon in San Francisco switches to a vertically centered form. And each operating system works with the typeface to apply size-specific font features automatically.\n\nSF Pro\n\nThis neutral, flexible, sans-serif typeface is the system font for Apple platforms. SF Pro features nine weights, variable optical sizes for optimal legibility, four widths, and includes a rounded variant. SF Pro supports over 150 languages across Latin, Greek, and Cyrillic scripts.\n\nDownload SF Pro\n\nSF Compact\n\nSharing many features with SF Pro, SF Compact features an efficient, compact design that is optimized for small sizes and narrow columns. SF Compact is the system font for watchOS and includes a rounded variant.\n\nDownload SF Compact\n\nSF Mono\n\nThis monospaced variant of San Francisco enables alignment between rows and columns of text, and is used in coding environments like Xcode. SF Mono features six weights and supports Latin, Greek, and Cyrillic scripts.\n\nDownload SF Mono\n\nNew York\n\nA companion to San Francisco, this serif typeface is based on essential aspects of historical type styles. New York features six weights, supports Latin, Greek, and Cyrillic scripts, and features variable optical sizes allowing it to perform as a traditional reading face at small sizes and a graphic display face at larger sizes.\n\nDownload New York\n\nSF script extensions\n\nLike San Francisco, these extensions to the Apple system font feature nine weights, a rounded variant, and variable optical sizes that automatically adjust spacing and proportion based on the point size.\n\nEach script extension has been designed to fit with SF Pro for multilingual typesetting, while respecting the natural proportions for each script by adjusting weight, contrast, and vertical metrics.\n\nSF Arabic\n\nA contemporary interpretation of the Naskh style with a rational and flexible design.\n\nDownload SF Arabic\n\nSF Armenian\n\nDesigned with proportions that have been adjusted for a better visual balance in multilingual typesetting.\n\nDownload SF Armenian\n\nSF Georgian\n\nSupports modern Georgian, Mkhedruli, and Mtavruli uppercase forms.\n\nDownload SF Georgian\n\nSF Hebrew\n\nWith full support of the Niqqud diacritical marks.\n\nDownload SF Hebrew\n\nHuman Interface Guidelines\n\nRead the Human Interface Guidelines to learn how to use these fonts in your apps on Apple platforms.\n\nExplore typography guidelines\n\nVideos\n\nGain insight into typographic principles and how they apply to the San Francisco fonts, the result of a deep collaboration between design and engineering teams. Th"
+    }
+  },
+  "productPages": {
+    "apple-iphone-en_desktop-1440": {
+      "url": "https://www.apple.com/iphone/",
+      "viewport": "desktop-1440",
+      "status": "ok",
+      "title": "iPhone - Apple",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntert",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 1440,
+        "height": 44
+      },
+      "h1": {
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "600",
+        "lineHeight": "84px",
+        "letterSpacing": "-1.2px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 157,
+        "height": 84
+      },
+      "h2s": [
+        {
+          "text": "iPhone Duo",
+          "fontSize": "56px",
+          "fontWeight": "600",
+          "lineHeight": "60px",
+          "letterSpacing": "-0.28px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "iPhone 18 Pro",
+          "fontSize": "56px",
+          "fontWeight": "600",
+          "lineHeight": "60px",
+          "letterSpacing": "-0.28px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Explore the lineup.",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Why Apple is the best\nplace to shop iPho",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "Starting Black Friday, get an Apple Gift Card up to $100Δ wh",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20.0003px",
+        "letterSpacing": "-0.224px",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "Buy",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "padding": "11px 21px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 102, 204)"
+      },
+      "containerWidths": [
+        1260,
+        1440
+      ],
+      "sections": [
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "56px",
+          "paddingBottom": "224px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        }
+      ]
+    },
+    "apple-mac-en_desktop-1440": {
+      "url": "https://www.apple.com/mac/",
+      "viewport": "desktop-1440",
+      "status": "ok",
+      "title": "Mac - Apple",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntert",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 1440,
+        "height": 44
+      },
+      "h1": {
+        "text": "Mac",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "600",
+        "lineHeight": "84px",
+        "letterSpacing": "-1.2px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 1164,
+        "height": 84
+      },
+      "h2s": [
+        {
+          "text": "Explore the lineup.",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Why Apple is the best\nplace to shop Mac.",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Help me choose.",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Switch to Mac.",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "-0.144px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "Starting Black Friday, get an Apple Gift Card up to $300* wh",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20.0003px",
+        "letterSpacing": "-0.224px",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "Learn more",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "padding": "11px 21px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgb(0, 113, 227)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "containerWidths": [
+        1440
+      ],
+      "sections": [
+        {
+          "bg": "rgb(255, 255, 255)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "120px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgb(255, 255, 255)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        }
+      ]
+    },
+    "apple-iphone-cn_desktop-1440": {
+      "url": "https://www.apple.com.cn/iphone/",
+      "viewport": "desktop-1440",
+      "status": "ok",
+      "title": "iPhone - Apple (中国大陆)",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\n商店\nMac\niPad\niPhone\nWatch\nVision\nAirPods\n家居\n娱乐\n配件\n技术支持\n",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 1440,
+        "height": 44
+      },
+      "h1": {
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "600",
+        "lineHeight": "87px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 164,
+        "height": 87
+      },
+      "h2s": [
+        {
+          "text": "iPhone Duo",
+          "fontSize": "56px",
+          "fontWeight": "600",
+          "lineHeight": "60px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "iPhone 18 Pro",
+          "fontSize": "56px",
+          "fontWeight": "600",
+          "lineHeight": "60px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "全系产品细细看",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "在 Apple 购买 iPhone\n好处多多",
+          "fontSize": "48px",
+          "fontWeight": "600",
+          "lineHeight": "52.0077px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "激活新 iPhone，可免费试用 3 个月 iCloud+ 服务 (50GB 存储方案)△。进一步了解",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "购买",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "padding": "11px 21px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 102, 204)"
+      },
+      "containerWidths": [
+        1260,
+        1440
+      ],
+      "sections": [
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "56px",
+          "paddingBottom": "224px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "144px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "144px",
+          "paddingBottom": "0px"
+        }
+      ]
+    },
+    "apple-iphone-en_mobile-390": {
+      "url": "https://www.apple.com/iphone/",
+      "viewport": "mobile-390",
+      "status": "ok",
+      "title": "iPhone - Apple",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\n0\n+",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 390,
+        "height": 48
+      },
+      "h1": {
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "lineHeight": "52.0077px",
+        "letterSpacing": "-0.144px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 341,
+        "height": 52
+      },
+      "h2s": [
+        {
+          "text": "iPhone Duo",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "iPhone 18 Pro",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Explore the lineup.",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Why Apple is the best\nplace to shop iPho",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "Starting Black Friday, get an Apple Gift Card up to $100Δ wh",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20.0003px",
+        "letterSpacing": "-0.224px",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "Buy",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "padding": "8px 15px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 102, 204)"
+      },
+      "containerWidths": [
+        341,
+        390
+      ],
+      "sections": [
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "32px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        }
+      ]
+    },
+    "apple-mac-en_mobile-390": {
+      "url": "https://www.apple.com/mac/",
+      "viewport": "mobile-390",
+      "status": "ok",
+      "title": "Mac - Apple",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\n0\n+",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "-0.374px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 390,
+        "height": 48
+      },
+      "h1": {
+        "text": "Mac",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 341,
+        "height": 44
+      },
+      "h2s": [
+        {
+          "text": "Explore the lineup.",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Why Apple is the best\nplace to shop Mac.",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Help me choose.",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "Switch to Mac.",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "36px",
+          "letterSpacing": "0.128px",
+          "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "Starting Black Friday, get an Apple Gift Card up to $300* wh",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20.0003px",
+        "letterSpacing": "-0.224px",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "Learn more",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "padding": "8px 15px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgb(0, 113, 227)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "containerWidths": [
+        390
+      ],
+      "sections": [
+        {
+          "bg": "rgb(255, 255, 255)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "56px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        },
+        {
+          "bg": "rgb(255, 255, 255)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        }
+      ]
+    },
+    "apple-iphone-cn_mobile-390": {
+      "url": "https://www.apple.com.cn/iphone/",
+      "viewport": "mobile-390",
+      "status": "ok",
+      "title": "iPhone - Apple (中国大陆)",
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(29, 29, 31)",
+      "bodyFont": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "bodySize": "17px",
+      "bodyLineHeight": "25px",
+      "nav": {
+        "text": "Apple\n0\n+",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 390,
+        "height": 48
+      },
+      "h1": {
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "lineHeight": "52.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 341,
+        "height": 53
+      },
+      "h2s": [
+        {
+          "text": "iPhone Duo",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "39px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "iPhone 18 Pro",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "39px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "全系产品细细看",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "39px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "text": "在 Apple 购买 iPhone\n好处多多",
+          "fontSize": "32px",
+          "fontWeight": "600",
+          "lineHeight": "39px",
+          "letterSpacing": "normal",
+          "fontFamily": "\"SF Pro SC\", \"SF Pro Display\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        }
+      ],
+      "pStyle": {
+        "text": "激活新 iPhone，可免费试用 3 个月 iCloud+ 服务 (50GB 存储方案)△。进一步了解",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "color": "rgb(29, 29, 31)",
+        "fontFamily": "\"SF Pro SC\", \"SF Pro Text\", \"SF Pro Icons\", \"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      "btnStyle": {
+        "text": "购买",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "padding": "8px 15px",
+        "borderRadius": "980px",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 102, 204)"
+      },
+      "containerWidths": [
+        341,
+        390
+      ],
+      "sections": [
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "32px",
+          "paddingBottom": "144px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "0px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        },
+        {
+          "bg": "rgb(245, 245, 247)",
+          "paddingTop": "112px",
+          "paddingBottom": "112px"
+        },
+        {
+          "bg": "rgba(0, 0, 0, 0)",
+          "paddingTop": "112px",
+          "paddingBottom": "0px"
+        }
+      ]
+    }
+  }
+}
